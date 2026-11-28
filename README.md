@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-11-28** — updated 2026-11-28T18:02:41Z (model v3).
+Assessment for **2026-11-28** — updated 2026-11-28T21:02:32Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 12 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 48.0h |
-| 🔴 | **Chertsey** | RED | 11 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 48.0h |
-| 🔴 | **Kingston Albany Reach** | RED | 6 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h |
-| 🔴 | **Kingston HMT** | RED | 6 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 48.0h |
-| 🔴 | **Ditton's Bend** | RED | 6 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 48.0h |
-| 🔴 | **Teddington** | RED | 6 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h |
-| 🔴 | **Hogsmill confluence** | RED | 6 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h |
-| 🔴 | **Minima Yacht Club** | RED | 6 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h |
+| 🔴 | **Walton Wharf** | RED | 13 m³/s | 2 CSO monitors discharging — only 7% safe historically<br>ThamesUpstream: Little Marlow 48.0h, Windsor (live) |
+| 🔴 | **Chertsey** | RED | 12 m³/s | 2 CSO monitors discharging — only 7% safe historically<br>ThamesUpstream: Little Marlow 48.0h, Windsor (live) |
+| 🔴 | **Kingston Albany Reach** | RED | 11 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream) — 0% safe historically<br>Mole: Leatherhead (live) · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor (live) |
+| 🔴 | **Kingston HMT** | RED | 11 m³/s | Multiple river CSOs active (Mole, ThamesUpstream) — 0% safe historically<br>Mole: Leatherhead (live) · ThamesUpstream: Little Marlow 48.0h, Windsor (live) |
+| 🔴 | **Ditton's Bend** | RED | 11 m³/s | Multiple river CSOs active (Mole, ThamesUpstream) — 0% safe historically<br>Mole: Leatherhead (live) · ThamesUpstream: Little Marlow 48.0h, Windsor (live) |
+| 🔴 | **Teddington** | RED | 11 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream) — 0% safe historically<br>Mole: Leatherhead (live) · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor (live) |
+| 🔴 | **Hogsmill confluence** | RED | 11 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream) — 0% safe historically<br>Mole: Leatherhead (live) · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor (live) |
+| 🔴 | **Minima Yacht Club** | RED | 11 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream) — 0% safe historically<br>Mole: Leatherhead (live) · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor (live) |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
