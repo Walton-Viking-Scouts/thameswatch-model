@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-03** — updated 2026-12-03T21:03:16Z (model v3).
+Assessment for **2026-12-04** — updated 2026-12-04T00:06:24Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 59 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 20.2h, Weybridge 3.2h · ThamesUpstream: Little Marlow 48.0h, Windsor 28.1h · rain 15mm/48h |
-| 🔴 | **Chertsey** | RED | 55 m³/s | 2 CSO monitors discharging — only 7% safe historically<br>ThamesUpstream: Little Marlow 48.0h, Windsor 28.1h · rain 15mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 59 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 20.2h, Weybridge 3.2h · Mole: Leatherhead 33.2h · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor 28.1h · rain 15mm/48h |
-| 🔴 | **Kingston HMT** | RED | 59 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 20.2h, Weybridge 3.2h · Mole: Leatherhead 33.2h · ThamesUpstream: Little Marlow 48.0h, Windsor 28.1h · rain 15mm/48h |
-| 🔴 | **Ditton's Bend** | RED | 59 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 20.2h, Weybridge 3.2h · Mole: Leatherhead 33.2h · ThamesUpstream: Little Marlow 48.0h, Windsor 28.1h · rain 15mm/48h |
-| 🔴 | **Teddington** | RED | 59 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 20.2h, Weybridge 3.2h · Mole: Leatherhead 33.2h · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor 28.1h · rain 15mm/48h |
-| 🔴 | **Hogsmill confluence** | RED | 59 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 20.2h, Weybridge 3.2h · Mole: Leatherhead 33.2h · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor 28.1h · rain 15mm/48h |
-| 🔴 | **Minima Yacht Club** | RED | 59 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 20.2h, Weybridge 3.2h · Mole: Leatherhead 33.2h · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor 28.1h · rain 15mm/48h |
+| 🔴 | **Walton Wharf** | RED | 65 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 35.8h, Weybridge 3.2h · ThamesUpstream: Little Marlow 48.0h, Windsor 44.8h · rain 15mm/48h |
+| 🔴 | **Chertsey** | RED | 56 m³/s | 2 CSO monitors discharging — only 7% safe historically<br>ThamesUpstream: Little Marlow 48.0h, Windsor 44.8h · rain 15mm/48h |
+| 🔴 | **Kingston Albany Reach** | RED | 69 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 35.8h, Weybridge 3.2h · Mole: Leatherhead 41.5h · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor 44.8h · rain 15mm/48h |
+| 🔴 | **Kingston HMT** | RED | 69 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 35.8h, Weybridge 3.2h · Mole: Leatherhead 41.5h · ThamesUpstream: Little Marlow 48.0h, Windsor 44.8h · rain 15mm/48h |
+| 🔴 | **Ditton's Bend** | RED | 69 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 35.8h, Weybridge 3.2h · Mole: Leatherhead 41.5h · ThamesUpstream: Little Marlow 48.0h, Windsor 44.8h · rain 15mm/48h |
+| 🔴 | **Teddington** | RED | 69 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 35.8h, Weybridge 3.2h · Mole: Leatherhead 41.5h · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor 44.8h · rain 15mm/48h |
+| 🔴 | **Hogsmill confluence** | RED | 69 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 35.8h, Weybridge 3.2h · Mole: Leatherhead 41.5h · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor 44.8h · rain 15mm/48h |
+| 🔴 | **Minima Yacht Club** | RED | 69 m³/s | Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 35.8h, Weybridge 3.2h · Mole: Leatherhead 41.5h · Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h, Windsor 44.8h · rain 15mm/48h |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
