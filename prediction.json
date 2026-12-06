@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T21:02:57Z",
-  "assessment_date": "2026-12-05",
+  "generated_at": "2026-12-06T00:06:20Z",
+  "assessment_date": "2026-12-06",
   "model_version": "v3",
   "sites": [
     {
@@ -9,18 +9,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 10.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 12.9h \u00b7 rain 4mm/48h",
-      "live_flow_m3s": 46.403,
+      "why_detail": "Wey: Ripley (live) \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 1.3h \u00b7 rain 29mm/7d antecedent",
+      "live_flow_m3s": 42.991,
       "flow_gauge": "walton",
       "inputs": {
-        "rain_48h": 4.45,
-        "rain_7d": 37.75,
-        "dry_days": 1,
+        "rain_48h": 0.71,
+        "rain_7d": 28.55,
+        "dry_days": 2,
         "season": "winter",
         "flow_m3s": 60.431,
         "cso_active_48h": true,
-        "cso_hours_48h": 139.9,
-        "cso_active_monitors": "Ripley(10.0h); Leatherhead(21.0h); Kingston Main(48.0h); Little Marlow(48.0h); Windsor(12.9h)",
+        "cso_hours_48h": 97.3,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Windsor(1.3h); Leatherhead(live); Ripley(live)",
         "upstream_ctx": {
           "walton_flow": 60.431,
           "wey_flow": 12.325,
@@ -30,15 +30,17 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.662,
-          "mole_flow_15min": 5.344
+          "wey_flow_15min": 7.481,
+          "mole_flow_15min": 5.301
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
         "flow_data_date": "2026-12-04",
-        "data_lag_days": 1,
-        "warnings": []
+        "data_lag_days": 2,
+        "warnings": [
+          "flow data 2 day(s) behind assessment date"
+        ]
       }
     },
     {
@@ -46,18 +48,18 @@
       "level": "RED",
       "confidence": 93,
       "explanation": "2 CSO monitors discharging \u2014 only 7% safe historically",
-      "why_detail": "ThamesUpstream: Little Marlow 48.0h, Windsor 12.9h \u00b7 rain 4mm/48h",
-      "live_flow_m3s": 44.029,
+      "why_detail": "ThamesUpstream: Little Marlow 48.0h, Windsor 1.3h \u00b7 rain 29mm/7d antecedent",
+      "live_flow_m3s": 42.435,
       "flow_gauge": "staines",
       "inputs": {
-        "rain_48h": 4.45,
-        "rain_7d": 37.75,
-        "dry_days": 1,
+        "rain_48h": 0.71,
+        "rain_7d": 28.55,
+        "dry_days": 2,
         "season": "winter",
         "flow_m3s": 60.431,
         "cso_active_48h": true,
-        "cso_hours_48h": 139.9,
-        "cso_active_monitors": "Ripley(10.0h); Leatherhead(21.0h); Kingston Main(48.0h); Little Marlow(48.0h); Windsor(12.9h)",
+        "cso_hours_48h": 97.3,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Windsor(1.3h); Leatherhead(live); Ripley(live)",
         "upstream_ctx": {
           "walton_flow": 60.431,
           "wey_flow": 12.325,
@@ -67,15 +69,17 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.662,
-          "mole_flow_15min": 5.344
+          "wey_flow_15min": 7.481,
+          "mole_flow_15min": 5.301
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
         "flow_data_date": "2026-12-04",
-        "data_lag_days": 1,
-        "warnings": []
+        "data_lag_days": 2,
+        "warnings": [
+          "flow data 2 day(s) behind assessment date"
+        ]
       }
     },
     {
@@ -83,18 +87,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 10.0h \u00b7 Mole: Leatherhead 21.0h \u00b7 Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 12.9h \u00b7 rain 4mm/48h",
-      "live_flow_m3s": 39.002,
+      "why_detail": "Wey: Ripley (live) \u00b7 Mole: Leatherhead (live) \u00b7 Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 1.3h \u00b7 rain 29mm/7d antecedent",
+      "live_flow_m3s": 40.028,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 4.45,
-        "rain_7d": 37.75,
-        "dry_days": 1,
+        "rain_48h": 0.71,
+        "rain_7d": 28.55,
+        "dry_days": 2,
         "season": "winter",
         "flow_m3s": 60.431,
         "cso_active_48h": true,
-        "cso_hours_48h": 139.9,
-        "cso_active_monitors": "Ripley(10.0h); Leatherhead(21.0h); Kingston Main(48.0h); Little Marlow(48.0h); Windsor(12.9h)",
+        "cso_hours_48h": 97.3,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Windsor(1.3h); Leatherhead(live); Ripley(live)",
         "upstream_ctx": {
           "walton_flow": 60.431,
           "wey_flow": 12.325,
@@ -104,15 +108,17 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.662,
-          "mole_flow_15min": 5.344
+          "wey_flow_15min": 7.481,
+          "mole_flow_15min": 5.301
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
         "flow_data_date": "2026-12-04",
-        "data_lag_days": 1,
-        "warnings": []
+        "data_lag_days": 2,
+        "warnings": [
+          "flow data 2 day(s) behind assessment date"
+        ]
       }
     },
     {
@@ -120,18 +126,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 10.0h \u00b7 Mole: Leatherhead 21.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 12.9h \u00b7 rain 4mm/48h",
-      "live_flow_m3s": 39.002,
+      "why_detail": "Wey: Ripley (live) \u00b7 Mole: Leatherhead (live) \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 1.3h \u00b7 rain 29mm/7d antecedent",
+      "live_flow_m3s": 40.028,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 4.45,
-        "rain_7d": 37.75,
-        "dry_days": 1,
+        "rain_48h": 0.71,
+        "rain_7d": 28.55,
+        "dry_days": 2,
         "season": "winter",
         "flow_m3s": 60.431,
         "cso_active_48h": true,
-        "cso_hours_48h": 139.9,
-        "cso_active_monitors": "Ripley(10.0h); Leatherhead(21.0h); Kingston Main(48.0h); Little Marlow(48.0h); Windsor(12.9h)",
+        "cso_hours_48h": 97.3,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Windsor(1.3h); Leatherhead(live); Ripley(live)",
         "upstream_ctx": {
           "walton_flow": 60.431,
           "wey_flow": 12.325,
@@ -141,15 +147,17 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.662,
-          "mole_flow_15min": 5.344
+          "wey_flow_15min": 7.481,
+          "mole_flow_15min": 5.301
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
         "flow_data_date": "2026-12-04",
-        "data_lag_days": 1,
-        "warnings": []
+        "data_lag_days": 2,
+        "warnings": [
+          "flow data 2 day(s) behind assessment date"
+        ]
       }
     },
     {
@@ -157,18 +165,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 10.0h \u00b7 Mole: Leatherhead 21.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 12.9h \u00b7 rain 4mm/48h",
-      "live_flow_m3s": 39.002,
+      "why_detail": "Wey: Ripley (live) \u00b7 Mole: Leatherhead (live) \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 1.3h \u00b7 rain 29mm/7d antecedent",
+      "live_flow_m3s": 40.028,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 4.45,
-        "rain_7d": 37.75,
-        "dry_days": 1,
+        "rain_48h": 0.71,
+        "rain_7d": 28.55,
+        "dry_days": 2,
         "season": "winter",
         "flow_m3s": 60.431,
         "cso_active_48h": true,
-        "cso_hours_48h": 139.9,
-        "cso_active_monitors": "Ripley(10.0h); Leatherhead(21.0h); Kingston Main(48.0h); Little Marlow(48.0h); Windsor(12.9h)",
+        "cso_hours_48h": 97.3,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Windsor(1.3h); Leatherhead(live); Ripley(live)",
         "upstream_ctx": {
           "walton_flow": 60.431,
           "wey_flow": 12.325,
@@ -178,15 +186,17 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.662,
-          "mole_flow_15min": 5.344
+          "wey_flow_15min": 7.481,
+          "mole_flow_15min": 5.301
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
         "flow_data_date": "2026-12-04",
-        "data_lag_days": 1,
-        "warnings": []
+        "data_lag_days": 2,
+        "warnings": [
+          "flow data 2 day(s) behind assessment date"
+        ]
       }
     },
     {
@@ -194,18 +204,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 10.0h \u00b7 Mole: Leatherhead 21.0h \u00b7 Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 12.9h \u00b7 rain 4mm/48h",
-      "live_flow_m3s": 39.002,
+      "why_detail": "Wey: Ripley (live) \u00b7 Mole: Leatherhead (live) \u00b7 Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 1.3h \u00b7 rain 29mm/7d antecedent",
+      "live_flow_m3s": 40.028,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 4.45,
-        "rain_7d": 37.75,
-        "dry_days": 1,
+        "rain_48h": 0.71,
+        "rain_7d": 28.55,
+        "dry_days": 2,
         "season": "winter",
         "flow_m3s": 60.431,
         "cso_active_48h": true,
-        "cso_hours_48h": 139.9,
-        "cso_active_monitors": "Ripley(10.0h); Leatherhead(21.0h); Kingston Main(48.0h); Little Marlow(48.0h); Windsor(12.9h)",
+        "cso_hours_48h": 97.3,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Windsor(1.3h); Leatherhead(live); Ripley(live)",
         "upstream_ctx": {
           "walton_flow": 60.431,
           "wey_flow": 12.325,
@@ -215,15 +225,17 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.662,
-          "mole_flow_15min": 5.344
+          "wey_flow_15min": 7.481,
+          "mole_flow_15min": 5.301
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
         "flow_data_date": "2026-12-04",
-        "data_lag_days": 1,
-        "warnings": []
+        "data_lag_days": 2,
+        "warnings": [
+          "flow data 2 day(s) behind assessment date"
+        ]
       }
     },
     {
@@ -231,18 +243,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 10.0h \u00b7 Mole: Leatherhead 21.0h \u00b7 Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 12.9h \u00b7 rain 4mm/48h",
-      "live_flow_m3s": 39.002,
+      "why_detail": "Wey: Ripley (live) \u00b7 Mole: Leatherhead (live) \u00b7 Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 1.3h \u00b7 rain 29mm/7d antecedent",
+      "live_flow_m3s": 40.028,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 4.45,
-        "rain_7d": 37.75,
-        "dry_days": 1,
+        "rain_48h": 0.71,
+        "rain_7d": 28.55,
+        "dry_days": 2,
         "season": "winter",
         "flow_m3s": 60.431,
         "cso_active_48h": true,
-        "cso_hours_48h": 139.9,
-        "cso_active_monitors": "Ripley(10.0h); Leatherhead(21.0h); Kingston Main(48.0h); Little Marlow(48.0h); Windsor(12.9h)",
+        "cso_hours_48h": 97.3,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Windsor(1.3h); Leatherhead(live); Ripley(live)",
         "upstream_ctx": {
           "walton_flow": 60.431,
           "wey_flow": 12.325,
@@ -252,15 +264,17 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.662,
-          "mole_flow_15min": 5.344
+          "wey_flow_15min": 7.481,
+          "mole_flow_15min": 5.301
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
         "flow_data_date": "2026-12-04",
-        "data_lag_days": 1,
-        "warnings": []
+        "data_lag_days": 2,
+        "warnings": [
+          "flow data 2 day(s) behind assessment date"
+        ]
       }
     },
     {
@@ -268,18 +282,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 10.0h \u00b7 Mole: Leatherhead 21.0h \u00b7 Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 12.9h \u00b7 rain 4mm/48h",
-      "live_flow_m3s": 39.002,
+      "why_detail": "Wey: Ripley (live) \u00b7 Mole: Leatherhead (live) \u00b7 Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h, Windsor 1.3h \u00b7 rain 29mm/7d antecedent",
+      "live_flow_m3s": 40.028,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 4.45,
-        "rain_7d": 37.75,
-        "dry_days": 1,
+        "rain_48h": 0.71,
+        "rain_7d": 28.55,
+        "dry_days": 2,
         "season": "winter",
         "flow_m3s": 60.431,
         "cso_active_48h": true,
-        "cso_hours_48h": 139.9,
-        "cso_active_monitors": "Ripley(10.0h); Leatherhead(21.0h); Kingston Main(48.0h); Little Marlow(48.0h); Windsor(12.9h)",
+        "cso_hours_48h": 97.3,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Windsor(1.3h); Leatherhead(live); Ripley(live)",
         "upstream_ctx": {
           "walton_flow": 60.431,
           "wey_flow": 12.325,
@@ -289,32 +303,30 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.662,
-          "mole_flow_15min": 5.344
+          "wey_flow_15min": 7.481,
+          "mole_flow_15min": 5.301
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
         "flow_data_date": "2026-12-04",
-        "data_lag_days": 1,
-        "warnings": []
+        "data_lag_days": 2,
+        "warnings": [
+          "flow data 2 day(s) behind assessment date"
+        ]
       }
     }
   ],
   "upstream_watch": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "headwater_lag": "1-3 days",
     "catchments": [
       {
         "catchment": "Wey",
         "joins": "the Thames at Weybridge, above Walton",
         "rain_gauge": "Cranleigh rain (Wey catchment)",
-        "rain_5d_mm": 19.0,
+        "rain_5d_mm": 10.0,
         "rain_recent": [
-          {
-            "date": "2026-12-01",
-            "mm": 9.0
-          },
           {
             "date": "2026-12-02",
             "mm": 7.16
@@ -333,8 +345,8 @@
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 9.662,
-        "flow_change_pct": -20,
+        "flow_m3s": 7.481,
+        "flow_change_pct": -10,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "easing"
@@ -343,12 +355,8 @@
         "catchment": "Mole",
         "joins": "the Thames at East Molesey, above Kingston",
         "rain_gauge": "Burstow rain (Mole catchment)",
-        "rain_5d_mm": 15.3,
+        "rain_5d_mm": 8.6,
         "rain_recent": [
-          {
-            "date": "2026-12-01",
-            "mm": 6.76
-          },
           {
             "date": "2026-12-02",
             "mm": 6.98
@@ -367,8 +375,8 @@
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 5.344,
-        "flow_change_pct": -44,
+        "flow_m3s": 5.301,
+        "flow_change_pct": -39,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "easing"
@@ -377,12 +385,8 @@
         "catchment": "Thames",
         "joins": "the stretch from upstream (Reading and beyond)",
         "rain_gauge": "Reading University rain (Thames upstream)",
-        "rain_5d_mm": 21.3,
+        "rain_5d_mm": 18.2,
         "rain_recent": [
-          {
-            "date": "2026-12-01",
-            "mm": 3.06
-          },
           {
             "date": "2026-12-02",
             "mm": 17.22
@@ -401,7 +405,7 @@
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 37.117,
+        "flow_m3s": 37.01,
         "flow_change_pct": -11,
         "flow_window": "24h",
         "flow_source": "15min",
