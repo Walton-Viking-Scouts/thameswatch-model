@@ -14,26 +14,26 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-07** — updated 2026-12-07T15:02:19Z (model v3).
+Assessment for **2026-12-07** — updated 2026-12-07T18:02:48Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 34 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 24mm/7d antecedent |
-| 🔴 | **Chertsey** | RED | 34 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 24mm/7d antecedent |
-| 🔴 | **Kingston Albany Reach** | RED | 27 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 24mm/7d antecedent |
-| 🔴 | **Kingston HMT** | RED | 27 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 24mm/7d antecedent |
-| 🔴 | **Ditton's Bend** | RED | 27 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 24mm/7d antecedent |
-| 🔴 | **Teddington** | RED | 27 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 24mm/7d antecedent |
-| 🔴 | **Hogsmill confluence** | RED | 27 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 24mm/7d antecedent |
-| 🔴 | **Minima Yacht Club** | RED | 27 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 24mm/7d antecedent |
+| 🟠 | **Walton Wharf** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 24mm/7d antecedent |
+| 🟠 | **Chertsey** | AMBER | 30 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 24mm/7d antecedent |
+| 🟠 | **Kingston Albany Reach** | AMBER | 28 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 24mm/7d antecedent |
+| 🟠 | **Kingston HMT** | AMBER | 28 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 24mm/7d antecedent |
+| 🟠 | **Ditton's Bend** | AMBER | 28 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 24mm/7d antecedent |
+| 🟠 | **Teddington** | AMBER | 28 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 24mm/7d antecedent |
+| 🟠 | **Hogsmill confluence** | AMBER | 28 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 24mm/7d antecedent |
+| 🟠 | **Minima Yacht Club** | AMBER | 28 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 24mm/7d antecedent |
 
-**0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
+**0 🟢 GREEN · 8 🟠 AMBER · 0 🔴 RED**
 
 _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precautions_
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey easing · Mole easing · Thames easing._
+_Upstream watch (tributary flow, last 24h): Wey flat · Mole easing · Thames easing._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
