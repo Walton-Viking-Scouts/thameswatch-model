@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T00:06:14Z",
+  "generated_at": "2026-12-09T03:03:13Z",
   "assessment_date": "2026-12-09",
   "model_version": "v3",
   "sites": [
@@ -10,7 +10,7 @@
       "confidence": 86,
       "explanation": "Autumn/winter + CSO active \u2014 only 10-14% safe",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h \u00b7 rain 16mm/7d antecedent",
-      "live_flow_m3s": 23.846,
+      "live_flow_m3s": 24.126,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 0.17,
@@ -30,7 +30,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.765
+          "wey_flow_15min": 6.047,
+          "mole_flow_15min": 2.827
         }
       },
       "data_quality": {
@@ -38,7 +39,6 @@
         "flow_data_date": "2026-12-07",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -49,7 +49,7 @@
       "confidence": 86,
       "explanation": "Autumn/winter + CSO active \u2014 only 10-14% safe",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h \u00b7 rain 16mm/7d antecedent",
-      "live_flow_m3s": 26.407,
+      "live_flow_m3s": 25.198,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 0.17,
@@ -69,7 +69,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.765
+          "wey_flow_15min": 6.047,
+          "mole_flow_15min": 2.827
         }
       },
       "data_quality": {
@@ -77,7 +78,6 @@
         "flow_data_date": "2026-12-07",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -88,7 +88,7 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h \u00b7 rain 16mm/7d antecedent",
-      "live_flow_m3s": null,
+      "live_flow_m3s": 15.519,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.17,
@@ -108,7 +108,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.765
+          "wey_flow_15min": 6.047,
+          "mole_flow_15min": 2.827
         }
       },
       "data_quality": {
@@ -116,7 +117,6 @@
         "flow_data_date": "2026-12-07",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -127,7 +127,7 @@
       "confidence": 86,
       "explanation": "Autumn/winter + CSO active \u2014 only 10-14% safe",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h \u00b7 rain 16mm/7d antecedent",
-      "live_flow_m3s": null,
+      "live_flow_m3s": 15.519,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.17,
@@ -147,7 +147,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.765
+          "wey_flow_15min": 6.047,
+          "mole_flow_15min": 2.827
         }
       },
       "data_quality": {
@@ -155,7 +156,6 @@
         "flow_data_date": "2026-12-07",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -166,7 +166,7 @@
       "confidence": 86,
       "explanation": "Autumn/winter + CSO active \u2014 only 10-14% safe",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h \u00b7 rain 16mm/7d antecedent",
-      "live_flow_m3s": null,
+      "live_flow_m3s": 15.519,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.17,
@@ -186,7 +186,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.765
+          "wey_flow_15min": 6.047,
+          "mole_flow_15min": 2.827
         }
       },
       "data_quality": {
@@ -194,7 +195,6 @@
         "flow_data_date": "2026-12-07",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -205,7 +205,7 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h \u00b7 rain 16mm/7d antecedent",
-      "live_flow_m3s": null,
+      "live_flow_m3s": 15.519,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.17,
@@ -225,7 +225,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.765
+          "wey_flow_15min": 6.047,
+          "mole_flow_15min": 2.827
         }
       },
       "data_quality": {
@@ -233,7 +234,6 @@
         "flow_data_date": "2026-12-07",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -244,7 +244,7 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h \u00b7 rain 16mm/7d antecedent",
-      "live_flow_m3s": null,
+      "live_flow_m3s": 15.519,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.17,
@@ -264,7 +264,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.765
+          "wey_flow_15min": 6.047,
+          "mole_flow_15min": 2.827
         }
       },
       "data_quality": {
@@ -272,7 +273,6 @@
         "flow_data_date": "2026-12-07",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -283,7 +283,7 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h \u00b7 rain 16mm/7d antecedent",
-      "live_flow_m3s": null,
+      "live_flow_m3s": 15.519,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.17,
@@ -303,7 +303,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.765
+          "wey_flow_15min": 6.047,
+          "mole_flow_15min": 2.827
         }
       },
       "data_quality": {
@@ -311,7 +312,6 @@
         "flow_data_date": "2026-12-07",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -342,14 +342,18 @@
           {
             "date": "2026-12-08",
             "mm": 0.02
+          },
+          {
+            "date": "2026-12-09",
+            "mm": 0.0
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 5.765,
-        "flow_change_pct": -18,
+        "flow_m3s": 6.047,
+        "flow_change_pct": -4,
         "flow_window": "24h",
         "flow_source": "15min",
-        "status": "easing"
+        "status": "flat"
       },
       {
         "catchment": "Mole",
@@ -372,11 +376,15 @@
           {
             "date": "2026-12-08",
             "mm": 0.0
+          },
+          {
+            "date": "2026-12-09",
+            "mm": 0.0
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 2.822,
-        "flow_change_pct": -14,
+        "flow_m3s": 2.827,
+        "flow_change_pct": -13,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "easing"
@@ -402,13 +410,17 @@
           {
             "date": "2026-12-08",
             "mm": 0.12
+          },
+          {
+            "date": "2026-12-09",
+            "mm": 0.0
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 27.123,
-        "flow_change_pct": -17,
+        "flow_m3s": 23.39,
+        "flow_change_pct": -16,
         "flow_window": "24h",
-        "flow_source": "daily",
+        "flow_source": "15min",
         "status": "easing"
       }
     ]
