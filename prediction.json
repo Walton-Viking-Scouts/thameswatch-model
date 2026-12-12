@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T09:03:57Z",
+  "generated_at": "2026-12-12T12:03:49Z",
   "assessment_date": "2026-12-12",
   "model_version": "v3",
   "sites": [
     {
       "site": "Walton Wharf",
       "level": "RED",
-      "confidence": 86,
-      "explanation": "Autumn/winter + CSO active \u2014 only 10-14% safe",
+      "confidence": 100,
+      "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 16.493,
+      "live_flow_m3s": 22.425,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 1.55,
@@ -20,7 +20,7 @@
         "flow_m3s": 28.567,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 28.567,
           "wey_flow": 6.235,
@@ -30,8 +30,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 6.191,
-          "mole_flow_15min": 2.709
+          "wey_flow_15min": 6.145,
+          "mole_flow_15min": 2.671
         }
       },
       "data_quality": {
@@ -49,7 +49,7 @@
       "confidence": 86,
       "explanation": "Autumn/winter + CSO active \u2014 only 10-14% safe",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 18.963,
+      "live_flow_m3s": 22.224,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 1.55,
@@ -59,7 +59,7 @@
         "flow_m3s": 28.567,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 28.567,
           "wey_flow": 6.235,
@@ -69,8 +69,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 6.191,
-          "mole_flow_15min": 2.709
+          "wey_flow_15min": 6.145,
+          "mole_flow_15min": 2.671
         }
       },
       "data_quality": {
@@ -86,9 +86,9 @@
       "site": "Kingston Albany Reach",
       "level": "RED",
       "confidence": 100,
-      "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
+      "explanation": "Multiple river CSOs active (Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 12.439,
+      "live_flow_m3s": 14.864,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.55,
@@ -98,7 +98,7 @@
         "flow_m3s": 28.567,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 28.567,
           "wey_flow": 6.235,
@@ -108,8 +108,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 6.191,
-          "mole_flow_15min": 2.709
+          "wey_flow_15min": 6.145,
+          "mole_flow_15min": 2.671
         }
       },
       "data_quality": {
@@ -124,10 +124,10 @@
     {
       "site": "Kingston HMT",
       "level": "RED",
-      "confidence": 86,
-      "explanation": "Autumn/winter + CSO active \u2014 only 10-14% safe",
+      "confidence": 100,
+      "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 12.439,
+      "live_flow_m3s": 14.864,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.55,
@@ -137,7 +137,7 @@
         "flow_m3s": 28.567,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 28.567,
           "wey_flow": 6.235,
@@ -147,8 +147,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 6.191,
-          "mole_flow_15min": 2.709
+          "wey_flow_15min": 6.145,
+          "mole_flow_15min": 2.671
         }
       },
       "data_quality": {
@@ -163,10 +163,10 @@
     {
       "site": "Ditton's Bend",
       "level": "RED",
-      "confidence": 86,
-      "explanation": "Autumn/winter + CSO active \u2014 only 10-14% safe",
+      "confidence": 100,
+      "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 12.439,
+      "live_flow_m3s": 14.864,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.55,
@@ -176,7 +176,7 @@
         "flow_m3s": 28.567,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 28.567,
           "wey_flow": 6.235,
@@ -186,8 +186,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 6.191,
-          "mole_flow_15min": 2.709
+          "wey_flow_15min": 6.145,
+          "mole_flow_15min": 2.671
         }
       },
       "data_quality": {
@@ -203,9 +203,9 @@
       "site": "Teddington",
       "level": "RED",
       "confidence": 100,
-      "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
+      "explanation": "Multiple river CSOs active (Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 12.439,
+      "live_flow_m3s": 14.864,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.55,
@@ -215,7 +215,7 @@
         "flow_m3s": 28.567,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 28.567,
           "wey_flow": 6.235,
@@ -225,8 +225,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 6.191,
-          "mole_flow_15min": 2.709
+          "wey_flow_15min": 6.145,
+          "mole_flow_15min": 2.671
         }
       },
       "data_quality": {
@@ -242,9 +242,9 @@
       "site": "Hogsmill confluence",
       "level": "RED",
       "confidence": 100,
-      "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
+      "explanation": "Multiple river CSOs active (Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 12.439,
+      "live_flow_m3s": 14.864,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.55,
@@ -254,7 +254,7 @@
         "flow_m3s": 28.567,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 28.567,
           "wey_flow": 6.235,
@@ -264,8 +264,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 6.191,
-          "mole_flow_15min": 2.709
+          "wey_flow_15min": 6.145,
+          "mole_flow_15min": 2.671
         }
       },
       "data_quality": {
@@ -281,9 +281,9 @@
       "site": "Minima Yacht Club",
       "level": "RED",
       "confidence": 100,
-      "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
+      "explanation": "Multiple river CSOs active (Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 12.439,
+      "live_flow_m3s": 14.864,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.55,
@@ -293,7 +293,7 @@
         "flow_m3s": 28.567,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 28.567,
           "wey_flow": 6.235,
@@ -303,8 +303,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 6.191,
-          "mole_flow_15min": 2.709
+          "wey_flow_15min": 6.145,
+          "mole_flow_15min": 2.671
         }
       },
       "data_quality": {
@@ -349,7 +349,7 @@
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 6.19,
+        "flow_m3s": 6.143,
         "flow_change_pct": 2,
         "flow_window": "24h",
         "flow_source": "15min",
@@ -383,8 +383,8 @@
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 2.706,
-        "flow_change_pct": -17,
+        "flow_m3s": 2.669,
+        "flow_change_pct": -16,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "easing"
@@ -417,8 +417,8 @@
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 21.522,
-        "flow_change_pct": -4,
+        "flow_m3s": 21.66,
+        "flow_change_pct": -3,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
