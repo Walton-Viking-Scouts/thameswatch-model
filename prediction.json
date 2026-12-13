@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T18:02:55Z",
+  "generated_at": "2026-12-13T21:02:47Z",
   "assessment_date": "2026-12-13",
   "model_version": "v3",
   "sites": [
@@ -10,37 +10,35 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 17.203,
+      "live_flow_m3s": 16.977,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 1.49,
         "rain_7d": 3.15,
         "dry_days": 9,
         "season": "winter",
-        "flow_m3s": 14.093,
+        "flow_m3s": 18.351,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
         "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
-          "walton_flow": 14.093,
-          "wey_flow": 6.094,
-          "mole_flow": 2.893,
-          "wey_pct": 43.24132548073512,
-          "mole_pct": 20.527921663237066,
+          "walton_flow": 18.351,
+          "wey_flow": 6.041,
+          "mole_flow": 2.718,
+          "wey_pct": 32.919186965288,
+          "mole_pct": 14.811181951937225,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.985,
-          "mole_flow_15min": 2.56
+          "wey_flow_15min": 6.055,
+          "mole_flow_15min": 2.472
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-11",
-        "data_lag_days": 2,
-        "warnings": [
-          "flow data 2 day(s) behind assessment date"
-        ]
+        "flow_data_date": "2026-12-12",
+        "data_lag_days": 1,
+        "warnings": []
       }
     },
     {
@@ -49,37 +47,35 @@
       "confidence": 86,
       "explanation": "Autumn/winter + CSO active \u2014 only 10-14% safe",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 19.284,
+      "live_flow_m3s": 17.458,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 1.49,
         "rain_7d": 3.15,
         "dry_days": 9,
         "season": "winter",
-        "flow_m3s": 14.093,
+        "flow_m3s": 18.351,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
         "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
-          "walton_flow": 14.093,
-          "wey_flow": 6.094,
-          "mole_flow": 2.893,
-          "wey_pct": 43.24132548073512,
-          "mole_pct": 20.527921663237066,
+          "walton_flow": 18.351,
+          "wey_flow": 6.041,
+          "mole_flow": 2.718,
+          "wey_pct": 32.919186965288,
+          "mole_pct": 14.811181951937225,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.985,
-          "mole_flow_15min": 2.56
+          "wey_flow_15min": 6.055,
+          "mole_flow_15min": 2.472
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-11",
-        "data_lag_days": 2,
-        "warnings": [
-          "flow data 2 day(s) behind assessment date"
-        ]
+        "flow_data_date": "2026-12-12",
+        "data_lag_days": 1,
+        "warnings": []
       }
     },
     {
@@ -88,37 +84,35 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 9.024,
+      "live_flow_m3s": 12.664,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.49,
         "rain_7d": 3.15,
         "dry_days": 9,
         "season": "winter",
-        "flow_m3s": 14.093,
+        "flow_m3s": 18.351,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
         "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
-          "walton_flow": 14.093,
-          "wey_flow": 6.094,
-          "mole_flow": 2.893,
-          "wey_pct": 43.24132548073512,
-          "mole_pct": 20.527921663237066,
+          "walton_flow": 18.351,
+          "wey_flow": 6.041,
+          "mole_flow": 2.718,
+          "wey_pct": 32.919186965288,
+          "mole_pct": 14.811181951937225,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.985,
-          "mole_flow_15min": 2.56
+          "wey_flow_15min": 6.055,
+          "mole_flow_15min": 2.472
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-11",
-        "data_lag_days": 2,
-        "warnings": [
-          "flow data 2 day(s) behind assessment date"
-        ]
+        "flow_data_date": "2026-12-12",
+        "data_lag_days": 1,
+        "warnings": []
       }
     },
     {
@@ -127,37 +121,35 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 9.024,
+      "live_flow_m3s": 12.664,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.49,
         "rain_7d": 3.15,
         "dry_days": 9,
         "season": "winter",
-        "flow_m3s": 14.093,
+        "flow_m3s": 18.351,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
         "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
-          "walton_flow": 14.093,
-          "wey_flow": 6.094,
-          "mole_flow": 2.893,
-          "wey_pct": 43.24132548073512,
-          "mole_pct": 20.527921663237066,
+          "walton_flow": 18.351,
+          "wey_flow": 6.041,
+          "mole_flow": 2.718,
+          "wey_pct": 32.919186965288,
+          "mole_pct": 14.811181951937225,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.985,
-          "mole_flow_15min": 2.56
+          "wey_flow_15min": 6.055,
+          "mole_flow_15min": 2.472
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-11",
-        "data_lag_days": 2,
-        "warnings": [
-          "flow data 2 day(s) behind assessment date"
-        ]
+        "flow_data_date": "2026-12-12",
+        "data_lag_days": 1,
+        "warnings": []
       }
     },
     {
@@ -166,37 +158,35 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 9.024,
+      "live_flow_m3s": 12.664,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.49,
         "rain_7d": 3.15,
         "dry_days": 9,
         "season": "winter",
-        "flow_m3s": 14.093,
+        "flow_m3s": 18.351,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
         "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
-          "walton_flow": 14.093,
-          "wey_flow": 6.094,
-          "mole_flow": 2.893,
-          "wey_pct": 43.24132548073512,
-          "mole_pct": 20.527921663237066,
+          "walton_flow": 18.351,
+          "wey_flow": 6.041,
+          "mole_flow": 2.718,
+          "wey_pct": 32.919186965288,
+          "mole_pct": 14.811181951937225,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.985,
-          "mole_flow_15min": 2.56
+          "wey_flow_15min": 6.055,
+          "mole_flow_15min": 2.472
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-11",
-        "data_lag_days": 2,
-        "warnings": [
-          "flow data 2 day(s) behind assessment date"
-        ]
+        "flow_data_date": "2026-12-12",
+        "data_lag_days": 1,
+        "warnings": []
       }
     },
     {
@@ -205,37 +195,35 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 9.024,
+      "live_flow_m3s": 12.664,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.49,
         "rain_7d": 3.15,
         "dry_days": 9,
         "season": "winter",
-        "flow_m3s": 14.093,
+        "flow_m3s": 18.351,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
         "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
-          "walton_flow": 14.093,
-          "wey_flow": 6.094,
-          "mole_flow": 2.893,
-          "wey_pct": 43.24132548073512,
-          "mole_pct": 20.527921663237066,
+          "walton_flow": 18.351,
+          "wey_flow": 6.041,
+          "mole_flow": 2.718,
+          "wey_pct": 32.919186965288,
+          "mole_pct": 14.811181951937225,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.985,
-          "mole_flow_15min": 2.56
+          "wey_flow_15min": 6.055,
+          "mole_flow_15min": 2.472
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-11",
-        "data_lag_days": 2,
-        "warnings": [
-          "flow data 2 day(s) behind assessment date"
-        ]
+        "flow_data_date": "2026-12-12",
+        "data_lag_days": 1,
+        "warnings": []
       }
     },
     {
@@ -244,37 +232,35 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 9.024,
+      "live_flow_m3s": 12.664,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.49,
         "rain_7d": 3.15,
         "dry_days": 9,
         "season": "winter",
-        "flow_m3s": 14.093,
+        "flow_m3s": 18.351,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
         "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
-          "walton_flow": 14.093,
-          "wey_flow": 6.094,
-          "mole_flow": 2.893,
-          "wey_pct": 43.24132548073512,
-          "mole_pct": 20.527921663237066,
+          "walton_flow": 18.351,
+          "wey_flow": 6.041,
+          "mole_flow": 2.718,
+          "wey_pct": 32.919186965288,
+          "mole_pct": 14.811181951937225,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.985,
-          "mole_flow_15min": 2.56
+          "wey_flow_15min": 6.055,
+          "mole_flow_15min": 2.472
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-11",
-        "data_lag_days": 2,
-        "warnings": [
-          "flow data 2 day(s) behind assessment date"
-        ]
+        "flow_data_date": "2026-12-12",
+        "data_lag_days": 1,
+        "warnings": []
       }
     },
     {
@@ -283,37 +269,35 @@
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream, Wey) \u2014 0% safe historically",
       "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h",
-      "live_flow_m3s": 9.024,
+      "live_flow_m3s": 12.664,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 1.49,
         "rain_7d": 3.15,
         "dry_days": 9,
         "season": "winter",
-        "flow_m3s": 14.093,
+        "flow_m3s": 18.351,
         "cso_active_48h": true,
         "cso_hours_48h": 96.0,
         "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
-          "walton_flow": 14.093,
-          "wey_flow": 6.094,
-          "mole_flow": 2.893,
-          "wey_pct": 43.24132548073512,
-          "mole_pct": 20.527921663237066,
+          "walton_flow": 18.351,
+          "wey_flow": 6.041,
+          "mole_flow": 2.718,
+          "wey_pct": 32.919186965288,
+          "mole_pct": 14.811181951937225,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.985,
-          "mole_flow_15min": 2.56
+          "wey_flow_15min": 6.055,
+          "mole_flow_15min": 2.472
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-11",
-        "data_lag_days": 2,
-        "warnings": [
-          "flow data 2 day(s) behind assessment date"
-        ]
+        "flow_data_date": "2026-12-12",
+        "data_lag_days": 1,
+        "warnings": []
       }
     }
   ],
@@ -349,8 +333,8 @@
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 5.985,
-        "flow_change_pct": 0,
+        "flow_m3s": 6.055,
+        "flow_change_pct": 2,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
@@ -383,8 +367,8 @@
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 2.56,
-        "flow_change_pct": -2,
+        "flow_m3s": 2.472,
+        "flow_change_pct": -7,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
@@ -417,8 +401,8 @@
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 20.338,
-        "flow_change_pct": -4,
+        "flow_m3s": 20.063,
+        "flow_change_pct": -3,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
