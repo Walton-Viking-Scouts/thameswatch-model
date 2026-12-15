@@ -14,12 +14,12 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-15** — updated 2026-12-15T00:06:40Z (model v3).
+Assessment for **2026-12-15** — updated 2026-12-15T03:02:48Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
 | 🔴 | **Walton Wharf** | RED | 12 m³/s | Moderate rain (2mm) + CSO active — only 16% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
-| 🔴 | **Chertsey** | RED | 14 m³/s | Moderate rain (2mm) + CSO active — only 16% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
+| 🔴 | **Chertsey** | RED | 13 m³/s | Moderate rain (2mm) + CSO active — only 16% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
 | 🔴 | **Kingston Albany Reach** | RED | 9 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
 | 🔴 | **Kingston HMT** | RED | 9 m³/s | Moderate rain (2mm) + CSO active — only 16% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
 | 🔴 | **Ditton's Bend** | RED | 9 m³/s | Moderate rain (2mm) + CSO active — only 16% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
