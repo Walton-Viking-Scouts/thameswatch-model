@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T09:03:48Z",
+  "generated_at": "2026-12-15T12:04:09Z",
   "assessment_date": "2026-12-15",
   "model_version": "v3",
   "sites": [
@@ -9,8 +9,8 @@
       "level": "RED",
       "confidence": 84,
       "explanation": "Moderate rain (2mm) + CSO active \u2014 only 16% safe",
-      "why_detail": "ThamesUpstream: Little Marlow 48.0h \u00b7 rain 2mm/48h",
-      "live_flow_m3s": 11.554,
+      "why_detail": "ThamesUpstream: Little Marlow 44.7h \u00b7 rain 2mm/48h",
+      "live_flow_m3s": 12.59,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 2.14,
@@ -19,8 +19,8 @@
         "season": "winter",
         "flow_m3s": 16.573,
         "cso_active_48h": true,
-        "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_hours_48h": 92.7,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(44.7h)",
         "upstream_ctx": {
           "walton_flow": 16.573,
           "wey_flow": 6.073,
@@ -30,8 +30,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.803,
-          "mole_flow_15min": 2.534
+          "wey_flow_15min": 5.836,
+          "mole_flow_15min": 2.511
         }
       },
       "data_quality": {
@@ -48,8 +48,8 @@
       "level": "RED",
       "confidence": 84,
       "explanation": "Moderate rain (2mm) + CSO active \u2014 only 16% safe",
-      "why_detail": "ThamesUpstream: Little Marlow 48.0h \u00b7 rain 2mm/48h",
-      "live_flow_m3s": 13.918,
+      "why_detail": "ThamesUpstream: Little Marlow 44.7h \u00b7 rain 2mm/48h",
+      "live_flow_m3s": 13.986,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 2.14,
@@ -58,8 +58,8 @@
         "season": "winter",
         "flow_m3s": 16.573,
         "cso_active_48h": true,
-        "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_hours_48h": 92.7,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(44.7h)",
         "upstream_ctx": {
           "walton_flow": 16.573,
           "wey_flow": 6.073,
@@ -69,8 +69,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.803,
-          "mole_flow_15min": 2.534
+          "wey_flow_15min": 5.836,
+          "mole_flow_15min": 2.511
         }
       },
       "data_quality": {
@@ -87,8 +87,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
-      "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h \u00b7 rain 2mm/48h",
-      "live_flow_m3s": 7.829,
+      "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 44.7h \u00b7 rain 2mm/48h",
+      "live_flow_m3s": 7.608,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 2.14,
@@ -97,8 +97,8 @@
         "season": "winter",
         "flow_m3s": 16.573,
         "cso_active_48h": true,
-        "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_hours_48h": 92.7,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(44.7h)",
         "upstream_ctx": {
           "walton_flow": 16.573,
           "wey_flow": 6.073,
@@ -108,8 +108,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.803,
-          "mole_flow_15min": 2.534
+          "wey_flow_15min": 5.836,
+          "mole_flow_15min": 2.511
         }
       },
       "data_quality": {
@@ -126,8 +126,8 @@
       "level": "RED",
       "confidence": 84,
       "explanation": "Moderate rain (2mm) + CSO active \u2014 only 16% safe",
-      "why_detail": "ThamesUpstream: Little Marlow 48.0h \u00b7 rain 2mm/48h",
-      "live_flow_m3s": 7.829,
+      "why_detail": "ThamesUpstream: Little Marlow 44.7h \u00b7 rain 2mm/48h",
+      "live_flow_m3s": 7.608,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 2.14,
@@ -136,8 +136,8 @@
         "season": "winter",
         "flow_m3s": 16.573,
         "cso_active_48h": true,
-        "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_hours_48h": 92.7,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(44.7h)",
         "upstream_ctx": {
           "walton_flow": 16.573,
           "wey_flow": 6.073,
@@ -147,8 +147,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.803,
-          "mole_flow_15min": 2.534
+          "wey_flow_15min": 5.836,
+          "mole_flow_15min": 2.511
         }
       },
       "data_quality": {
@@ -165,8 +165,8 @@
       "level": "RED",
       "confidence": 84,
       "explanation": "Moderate rain (2mm) + CSO active \u2014 only 16% safe",
-      "why_detail": "ThamesUpstream: Little Marlow 48.0h \u00b7 rain 2mm/48h",
-      "live_flow_m3s": 7.829,
+      "why_detail": "ThamesUpstream: Little Marlow 44.7h \u00b7 rain 2mm/48h",
+      "live_flow_m3s": 7.608,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 2.14,
@@ -175,8 +175,8 @@
         "season": "winter",
         "flow_m3s": 16.573,
         "cso_active_48h": true,
-        "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_hours_48h": 92.7,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(44.7h)",
         "upstream_ctx": {
           "walton_flow": 16.573,
           "wey_flow": 6.073,
@@ -186,8 +186,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.803,
-          "mole_flow_15min": 2.534
+          "wey_flow_15min": 5.836,
+          "mole_flow_15min": 2.511
         }
       },
       "data_quality": {
@@ -204,8 +204,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
-      "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h \u00b7 rain 2mm/48h",
-      "live_flow_m3s": 7.829,
+      "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 44.7h \u00b7 rain 2mm/48h",
+      "live_flow_m3s": 7.608,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 2.14,
@@ -214,8 +214,8 @@
         "season": "winter",
         "flow_m3s": 16.573,
         "cso_active_48h": true,
-        "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_hours_48h": 92.7,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(44.7h)",
         "upstream_ctx": {
           "walton_flow": 16.573,
           "wey_flow": 6.073,
@@ -225,8 +225,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.803,
-          "mole_flow_15min": 2.534
+          "wey_flow_15min": 5.836,
+          "mole_flow_15min": 2.511
         }
       },
       "data_quality": {
@@ -243,8 +243,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
-      "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h \u00b7 rain 2mm/48h",
-      "live_flow_m3s": 7.829,
+      "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 44.7h \u00b7 rain 2mm/48h",
+      "live_flow_m3s": 7.608,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 2.14,
@@ -253,8 +253,8 @@
         "season": "winter",
         "flow_m3s": 16.573,
         "cso_active_48h": true,
-        "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_hours_48h": 92.7,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(44.7h)",
         "upstream_ctx": {
           "walton_flow": 16.573,
           "wey_flow": 6.073,
@@ -264,8 +264,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.803,
-          "mole_flow_15min": 2.534
+          "wey_flow_15min": 5.836,
+          "mole_flow_15min": 2.511
         }
       },
       "data_quality": {
@@ -282,8 +282,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Thames, ThamesUpstream) \u2014 0% safe historically",
-      "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 48.0h \u00b7 rain 2mm/48h",
-      "live_flow_m3s": 7.829,
+      "why_detail": "Thames: Kingston Main 48.0h \u00b7 ThamesUpstream: Little Marlow 44.7h \u00b7 rain 2mm/48h",
+      "live_flow_m3s": 7.608,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 2.14,
@@ -292,8 +292,8 @@
         "season": "winter",
         "flow_m3s": 16.573,
         "cso_active_48h": true,
-        "cso_hours_48h": 96.0,
-        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(48.0h)",
+        "cso_hours_48h": 92.7,
+        "cso_active_monitors": "Kingston Main(48.0h); Little Marlow(44.7h)",
         "upstream_ctx": {
           "walton_flow": 16.573,
           "wey_flow": 6.073,
@@ -303,8 +303,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 5.803,
-          "mole_flow_15min": 2.534
+          "wey_flow_15min": 5.836,
+          "mole_flow_15min": 2.511
         }
       },
       "data_quality": {
@@ -349,8 +349,8 @@
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 5.804,
-        "flow_change_pct": -5,
+        "flow_m3s": 5.84,
+        "flow_change_pct": -4,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
@@ -379,12 +379,12 @@
           },
           {
             "date": "2026-12-15",
-            "mm": 0.0
+            "mm": 0.01
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 2.533,
-        "flow_change_pct": 7,
+        "flow_m3s": 2.513,
+        "flow_change_pct": 6,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
@@ -417,11 +417,11 @@
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 19.217,
-        "flow_change_pct": -3,
+        "flow_m3s": 19.485,
+        "flow_change_pct": 11,
         "flow_window": "24h",
         "flow_source": "15min",
-        "status": "flat"
+        "status": "rising"
       }
     ]
   },
