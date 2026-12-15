@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-14** — updated 2026-12-14T21:02:45Z (model v3).
+Assessment for **2026-12-15** — updated 2026-12-15T00:06:40Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 12 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 3mm/48h |
-| 🔴 | **Chertsey** | RED | 14 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 3mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 10 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 3mm/48h |
-| 🔴 | **Kingston HMT** | RED | 10 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 3mm/48h |
-| 🔴 | **Ditton's Bend** | RED | 10 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 3mm/48h |
-| 🔴 | **Teddington** | RED | 10 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 3mm/48h |
-| 🔴 | **Hogsmill confluence** | RED | 10 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 3mm/48h |
-| 🔴 | **Minima Yacht Club** | RED | 10 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 3mm/48h |
+| 🔴 | **Walton Wharf** | RED | 12 m³/s | Moderate rain (2mm) + CSO active — only 16% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
+| 🔴 | **Chertsey** | RED | 14 m³/s | Moderate rain (2mm) + CSO active — only 16% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
+| 🔴 | **Kingston Albany Reach** | RED | 9 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
+| 🔴 | **Kingston HMT** | RED | 9 m³/s | Moderate rain (2mm) + CSO active — only 16% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
+| 🔴 | **Ditton's Bend** | RED | 9 m³/s | Moderate rain (2mm) + CSO active — only 16% safe<br>ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
+| 🔴 | **Teddington** | RED | 9 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
+| 🔴 | **Hogsmill confluence** | RED | 9 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
+| 🔴 | **Minima Yacht Club** | RED | 9 m³/s | Multiple river CSOs active (Thames, ThamesUpstream) — 0% safe historically<br>Thames: Kingston Main 48.0h · ThamesUpstream: Little Marlow 48.0h · rain 2mm/48h |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
@@ -33,7 +33,7 @@ _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precauti
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey flat · Mole flat · Thames easing._
+_Upstream watch (tributary flow, last 24h): Wey flat · Mole flat · Thames flat._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
