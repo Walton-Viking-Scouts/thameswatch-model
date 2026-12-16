@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-16** — updated 2026-12-16T18:03:40Z (model v3).
+Assessment for **2026-12-16** — updated 2026-12-16T21:02:46Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 14 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Chertsey** | RED | 16 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Kingston Albany Reach** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Kingston HMT** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Ditton's Bend** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Teddington** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Hogsmill confluence** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Minima Yacht Club** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
+| 🔴 | **Walton Wharf** | RED | 16 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge (live) · ThamesUpstream: Little Marlow 20.7h, Windsor (live) |
+| 🔴 | **Chertsey** | RED | 17 m³/s | 2 CSO monitors discharging — only 7% safe historically<br>ThamesUpstream: Little Marlow 20.7h, Windsor (live) |
+| 🔴 | **Kingston Albany Reach** | RED | 13 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge (live) · Mole: Leatherhead (live) · ThamesUpstream: Little Marlow 20.7h, Windsor (live) |
+| 🔴 | **Kingston HMT** | RED | 13 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge (live) · Mole: Leatherhead (live) · ThamesUpstream: Little Marlow 20.7h, Windsor (live) |
+| 🔴 | **Ditton's Bend** | RED | 13 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge (live) · Mole: Leatherhead (live) · ThamesUpstream: Little Marlow 20.7h, Windsor (live) |
+| 🔴 | **Teddington** | RED | 13 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge (live) · Mole: Leatherhead (live) · ThamesUpstream: Little Marlow 20.7h, Windsor (live) |
+| 🔴 | **Hogsmill confluence** | RED | 13 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge (live) · Mole: Leatherhead (live) · ThamesUpstream: Little Marlow 20.7h, Windsor (live) |
+| 🔴 | **Minima Yacht Club** | RED | 13 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge (live) · Mole: Leatherhead (live) · ThamesUpstream: Little Marlow 20.7h, Windsor (live) |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
@@ -33,7 +33,7 @@ _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precauti
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey flat · Mole flat · Thames flat._
+_Upstream watch (tributary flow, last 24h): Wey rising · Mole flat · Thames flat._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
