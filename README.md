@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-16** — updated 2026-12-16T15:03:36Z (model v3).
+Assessment for **2026-12-16** — updated 2026-12-16T18:03:40Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 15 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Chertsey** | RED | 17 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Kingston Albany Reach** | RED | 8 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Kingston HMT** | RED | 8 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Ditton's Bend** | RED | 8 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Teddington** | RED | 8 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Hogsmill confluence** | RED | 8 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
-| 🔴 | **Minima Yacht Club** | RED | 8 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
+| 🔴 | **Walton Wharf** | RED | 14 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
+| 🔴 | **Chertsey** | RED | 16 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
+| 🔴 | **Kingston Albany Reach** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
+| 🔴 | **Kingston HMT** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
+| 🔴 | **Ditton's Bend** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
+| 🔴 | **Teddington** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
+| 🔴 | **Hogsmill confluence** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
+| 🔴 | **Minima Yacht Club** | RED | 9 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Little Marlow 20.7h |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
