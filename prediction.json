@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T12:05:15Z",
+  "generated_at": "2026-12-19T15:02:40Z",
   "assessment_date": "2026-12-19",
   "model_version": "v3",
   "sites": [
@@ -9,8 +9,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising",
-      "live_flow_m3s": 42.187,
+      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising (15.7 m\u00b3/s)",
+      "live_flow_m3s": 45.144,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 3.26,
@@ -28,8 +28,10 @@
           "wey_pct": 33.99922670447222,
           "mole_pct": 15.25003222064699,
           "wey_rising": true,
-          "mole_rising": true,
-          "surge_source": "daily"
+          "mole_rising": false,
+          "surge_source": "15min-live",
+          "wey_flow_15min": 15.662,
+          "mole_flow_15min": 7.543
         }
       },
       "data_quality": {
@@ -37,8 +39,6 @@
         "flow_data_date": "2026-12-17",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -49,7 +49,7 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h",
-      "live_flow_m3s": 37.332,
+      "live_flow_m3s": 37.521,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 3.26,
@@ -67,8 +67,10 @@
           "wey_pct": 33.99922670447222,
           "mole_pct": 15.25003222064699,
           "wey_rising": true,
-          "mole_rising": true,
-          "surge_source": "daily"
+          "mole_rising": false,
+          "surge_source": "15min-live",
+          "wey_flow_15min": 15.662,
+          "mole_flow_15min": 7.543
         }
       },
       "data_quality": {
@@ -76,8 +78,6 @@
         "flow_data_date": "2026-12-17",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -87,8 +87,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising \u00b7 Mole flow rising",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising (15.7 m\u00b3/s)",
+      "live_flow_m3s": 43.628,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.26,
@@ -106,8 +106,10 @@
           "wey_pct": 33.99922670447222,
           "mole_pct": 15.25003222064699,
           "wey_rising": true,
-          "mole_rising": true,
-          "surge_source": "daily"
+          "mole_rising": false,
+          "surge_source": "15min-live",
+          "wey_flow_15min": 15.662,
+          "mole_flow_15min": 7.543
         }
       },
       "data_quality": {
@@ -115,8 +117,6 @@
         "flow_data_date": "2026-12-17",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -126,8 +126,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising \u00b7 Mole flow rising",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising (15.7 m\u00b3/s)",
+      "live_flow_m3s": 43.628,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.26,
@@ -145,8 +145,10 @@
           "wey_pct": 33.99922670447222,
           "mole_pct": 15.25003222064699,
           "wey_rising": true,
-          "mole_rising": true,
-          "surge_source": "daily"
+          "mole_rising": false,
+          "surge_source": "15min-live",
+          "wey_flow_15min": 15.662,
+          "mole_flow_15min": 7.543
         }
       },
       "data_quality": {
@@ -154,8 +156,6 @@
         "flow_data_date": "2026-12-17",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -165,8 +165,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising \u00b7 Mole flow rising",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising (15.7 m\u00b3/s)",
+      "live_flow_m3s": 43.628,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.26,
@@ -184,8 +184,10 @@
           "wey_pct": 33.99922670447222,
           "mole_pct": 15.25003222064699,
           "wey_rising": true,
-          "mole_rising": true,
-          "surge_source": "daily"
+          "mole_rising": false,
+          "surge_source": "15min-live",
+          "wey_flow_15min": 15.662,
+          "mole_flow_15min": 7.543
         }
       },
       "data_quality": {
@@ -193,8 +195,6 @@
         "flow_data_date": "2026-12-17",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -204,8 +204,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising \u00b7 Mole flow rising",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising (15.7 m\u00b3/s)",
+      "live_flow_m3s": 43.628,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.26,
@@ -223,8 +223,10 @@
           "wey_pct": 33.99922670447222,
           "mole_pct": 15.25003222064699,
           "wey_rising": true,
-          "mole_rising": true,
-          "surge_source": "daily"
+          "mole_rising": false,
+          "surge_source": "15min-live",
+          "wey_flow_15min": 15.662,
+          "mole_flow_15min": 7.543
         }
       },
       "data_quality": {
@@ -232,8 +234,6 @@
         "flow_data_date": "2026-12-17",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -243,8 +243,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising \u00b7 Mole flow rising",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising (15.7 m\u00b3/s)",
+      "live_flow_m3s": 43.628,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.26,
@@ -262,8 +262,10 @@
           "wey_pct": 33.99922670447222,
           "mole_pct": 15.25003222064699,
           "wey_rising": true,
-          "mole_rising": true,
-          "surge_source": "daily"
+          "mole_rising": false,
+          "surge_source": "15min-live",
+          "wey_flow_15min": 15.662,
+          "mole_flow_15min": 7.543
         }
       },
       "data_quality": {
@@ -271,8 +273,6 @@
         "flow_data_date": "2026-12-17",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -282,8 +282,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising \u00b7 Mole flow rising",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Ripley 11.8h, Weybridge 2.2h \u00b7 Mole: Leatherhead 41.2h \u00b7 ThamesUpstream: Windsor 23.2h \u00b7 rain 3mm/48h \u00b7 Wey flow rising (15.7 m\u00b3/s)",
+      "live_flow_m3s": 43.628,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.26,
@@ -301,8 +301,10 @@
           "wey_pct": 33.99922670447222,
           "mole_pct": 15.25003222064699,
           "wey_rising": true,
-          "mole_rising": true,
-          "surge_source": "daily"
+          "mole_rising": false,
+          "surge_source": "15min-live",
+          "wey_flow_15min": 15.662,
+          "mole_flow_15min": 7.543
         }
       },
       "data_quality": {
@@ -310,8 +312,6 @@
         "flow_data_date": "2026-12-17",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -325,7 +325,7 @@
         "catchment": "Wey",
         "joins": "the Thames at Weybridge, above Walton",
         "rain_gauge": "Cranleigh rain (Wey catchment)",
-        "rain_5d_mm": 25.3,
+        "rain_5d_mm": 25.6,
         "rain_recent": [
           {
             "date": "2026-12-15",
@@ -345,21 +345,21 @@
           },
           {
             "date": "2026-12-19",
-            "mm": 7.74
+            "mm": 8.05
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 10.957,
-        "flow_change_pct": 0,
+        "flow_m3s": 15.662,
+        "flow_change_pct": 57,
         "flow_window": "24h",
         "flow_source": "15min",
-        "status": "flat"
+        "status": "surge"
       },
       {
         "catchment": "Mole",
         "joins": "the Thames at East Molesey, above Kingston",
         "rain_gauge": "Burstow rain (Mole catchment)",
-        "rain_5d_mm": 11.6,
+        "rain_5d_mm": 12.5,
         "rain_recent": [
           {
             "date": "2026-12-15",
@@ -379,12 +379,12 @@
           },
           {
             "date": "2026-12-19",
-            "mm": 3.91
+            "mm": 4.82
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 7.134,
-        "flow_change_pct": -20,
+        "flow_m3s": 7.543,
+        "flow_change_pct": -16,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "easing"
@@ -393,7 +393,7 @@
         "catchment": "Thames",
         "joins": "the stretch from upstream (Reading and beyond)",
         "rain_gauge": "Reading University rain (Thames upstream)",
-        "rain_5d_mm": 18.8,
+        "rain_5d_mm": 19.1,
         "rain_recent": [
           {
             "date": "2026-12-15",
@@ -413,15 +413,15 @@
           },
           {
             "date": "2026-12-19",
-            "mm": 2.89
+            "mm": 3.2
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 33.609,
-        "flow_change_pct": 28,
+        "flow_m3s": 38.234,
+        "flow_change_pct": 38,
         "flow_window": "24h",
         "flow_source": "15min",
-        "status": "rising"
+        "status": "surge"
       }
     ]
   },
