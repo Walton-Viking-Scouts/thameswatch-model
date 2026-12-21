@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T00:07:04Z",
+  "generated_at": "2026-12-21T03:03:42Z",
   "assessment_date": "2026-12-21",
   "model_version": "v3",
   "sites": [
@@ -9,18 +9,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 ThamesUpstream: Windsor 47.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.9 m\u00b3/s)",
-      "live_flow_m3s": 87.777,
+      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 ThamesUpstream: Windsor 37.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.8 m\u00b3/s)",
+      "live_flow_m3s": 88.118,
       "flow_gauge": "walton",
       "inputs": {
-        "rain_48h": 16.01,
-        "rain_7d": 29.81,
+        "rain_48h": 16.02,
+        "rain_7d": 29.82,
         "dry_days": 0,
         "season": "winter",
         "flow_m3s": 60.197,
         "cso_active_48h": true,
-        "cso_hours_48h": 187.3,
-        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(47.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
+        "cso_hours_48h": 177.3,
+        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(37.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
         "upstream_ctx": {
           "walton_flow": 60.197,
           "wey_flow": 16.111,
@@ -28,9 +28,10 @@
           "wey_pct": 26.76379221555891,
           "mole_pct": 15.050583916142003,
           "wey_rising": true,
-          "mole_rising": false,
+          "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 25.873
+          "wey_flow_15min": 25.767,
+          "mole_flow_15min": 20.33
         }
       },
       "data_quality": {
@@ -38,7 +39,6 @@
         "flow_data_date": "2026-12-19",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -48,18 +48,18 @@
       "level": "RED",
       "confidence": 95,
       "explanation": "Heavy rain (16mm/48h) \u2014 only 5-20% safe",
-      "why_detail": "ThamesUpstream: Windsor 47.9h \u00b7 rain 16mm/48h",
-      "live_flow_m3s": null,
+      "why_detail": "ThamesUpstream: Windsor 37.9h \u00b7 rain 16mm/48h",
+      "live_flow_m3s": 64.498,
       "flow_gauge": "staines",
       "inputs": {
-        "rain_48h": 16.01,
-        "rain_7d": 29.81,
+        "rain_48h": 16.02,
+        "rain_7d": 29.82,
         "dry_days": 0,
         "season": "winter",
         "flow_m3s": 60.197,
         "cso_active_48h": true,
-        "cso_hours_48h": 187.3,
-        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(47.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
+        "cso_hours_48h": 177.3,
+        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(37.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
         "upstream_ctx": {
           "walton_flow": 60.197,
           "wey_flow": 16.111,
@@ -67,9 +67,10 @@
           "wey_pct": 26.76379221555891,
           "mole_pct": 15.050583916142003,
           "wey_rising": true,
-          "mole_rising": false,
+          "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 25.873
+          "wey_flow_15min": 25.767,
+          "mole_flow_15min": 20.33
         }
       },
       "data_quality": {
@@ -77,7 +78,6 @@
         "flow_data_date": "2026-12-19",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -87,18 +87,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 47.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.9 m\u00b3/s)",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 37.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.8 m\u00b3/s) \u00b7 Mole flow rising (20.3 m\u00b3/s)",
+      "live_flow_m3s": 95.672,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 16.01,
-        "rain_7d": 29.81,
+        "rain_48h": 16.02,
+        "rain_7d": 29.82,
         "dry_days": 0,
         "season": "winter",
         "flow_m3s": 60.197,
         "cso_active_48h": true,
-        "cso_hours_48h": 187.3,
-        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(47.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
+        "cso_hours_48h": 177.3,
+        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(37.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
         "upstream_ctx": {
           "walton_flow": 60.197,
           "wey_flow": 16.111,
@@ -106,9 +106,10 @@
           "wey_pct": 26.76379221555891,
           "mole_pct": 15.050583916142003,
           "wey_rising": true,
-          "mole_rising": false,
+          "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 25.873
+          "wey_flow_15min": 25.767,
+          "mole_flow_15min": 20.33
         }
       },
       "data_quality": {
@@ -116,7 +117,6 @@
         "flow_data_date": "2026-12-19",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -126,18 +126,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 47.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.9 m\u00b3/s)",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 37.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.8 m\u00b3/s) \u00b7 Mole flow rising (20.3 m\u00b3/s)",
+      "live_flow_m3s": 95.672,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 16.01,
-        "rain_7d": 29.81,
+        "rain_48h": 16.02,
+        "rain_7d": 29.82,
         "dry_days": 0,
         "season": "winter",
         "flow_m3s": 60.197,
         "cso_active_48h": true,
-        "cso_hours_48h": 187.3,
-        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(47.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
+        "cso_hours_48h": 177.3,
+        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(37.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
         "upstream_ctx": {
           "walton_flow": 60.197,
           "wey_flow": 16.111,
@@ -145,9 +145,10 @@
           "wey_pct": 26.76379221555891,
           "mole_pct": 15.050583916142003,
           "wey_rising": true,
-          "mole_rising": false,
+          "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 25.873
+          "wey_flow_15min": 25.767,
+          "mole_flow_15min": 20.33
         }
       },
       "data_quality": {
@@ -155,7 +156,6 @@
         "flow_data_date": "2026-12-19",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -165,18 +165,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 47.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.9 m\u00b3/s)",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 37.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.8 m\u00b3/s) \u00b7 Mole flow rising (20.3 m\u00b3/s)",
+      "live_flow_m3s": 95.672,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 16.01,
-        "rain_7d": 29.81,
+        "rain_48h": 16.02,
+        "rain_7d": 29.82,
         "dry_days": 0,
         "season": "winter",
         "flow_m3s": 60.197,
         "cso_active_48h": true,
-        "cso_hours_48h": 187.3,
-        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(47.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
+        "cso_hours_48h": 177.3,
+        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(37.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
         "upstream_ctx": {
           "walton_flow": 60.197,
           "wey_flow": 16.111,
@@ -184,9 +184,10 @@
           "wey_pct": 26.76379221555891,
           "mole_pct": 15.050583916142003,
           "wey_rising": true,
-          "mole_rising": false,
+          "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 25.873
+          "wey_flow_15min": 25.767,
+          "mole_flow_15min": 20.33
         }
       },
       "data_quality": {
@@ -194,7 +195,6 @@
         "flow_data_date": "2026-12-19",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -204,18 +204,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 47.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.9 m\u00b3/s)",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 37.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.8 m\u00b3/s) \u00b7 Mole flow rising (20.3 m\u00b3/s)",
+      "live_flow_m3s": 95.672,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 16.01,
-        "rain_7d": 29.81,
+        "rain_48h": 16.02,
+        "rain_7d": 29.82,
         "dry_days": 0,
         "season": "winter",
         "flow_m3s": 60.197,
         "cso_active_48h": true,
-        "cso_hours_48h": 187.3,
-        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(47.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
+        "cso_hours_48h": 177.3,
+        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(37.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
         "upstream_ctx": {
           "walton_flow": 60.197,
           "wey_flow": 16.111,
@@ -223,9 +223,10 @@
           "wey_pct": 26.76379221555891,
           "mole_pct": 15.050583916142003,
           "wey_rising": true,
-          "mole_rising": false,
+          "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 25.873
+          "wey_flow_15min": 25.767,
+          "mole_flow_15min": 20.33
         }
       },
       "data_quality": {
@@ -233,7 +234,6 @@
         "flow_data_date": "2026-12-19",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -243,18 +243,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 47.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.9 m\u00b3/s)",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 37.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.8 m\u00b3/s) \u00b7 Mole flow rising (20.3 m\u00b3/s)",
+      "live_flow_m3s": 95.672,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 16.01,
-        "rain_7d": 29.81,
+        "rain_48h": 16.02,
+        "rain_7d": 29.82,
         "dry_days": 0,
         "season": "winter",
         "flow_m3s": 60.197,
         "cso_active_48h": true,
-        "cso_hours_48h": 187.3,
-        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(47.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
+        "cso_hours_48h": 177.3,
+        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(37.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
         "upstream_ctx": {
           "walton_flow": 60.197,
           "wey_flow": 16.111,
@@ -262,9 +262,10 @@
           "wey_pct": 26.76379221555891,
           "mole_pct": 15.050583916142003,
           "wey_rising": true,
-          "mole_rising": false,
+          "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 25.873
+          "wey_flow_15min": 25.767,
+          "mole_flow_15min": 20.33
         }
       },
       "data_quality": {
@@ -272,7 +273,6 @@
         "flow_data_date": "2026-12-19",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -282,18 +282,18 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 47.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.9 m\u00b3/s)",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Woking 5.5h, Ripley 48.0h, Weybridge 26.0h \u00b7 Mole: Esher 4.1h, Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 37.9h \u00b7 rain 16mm/48h \u00b7 Wey flow rising (25.8 m\u00b3/s) \u00b7 Mole flow rising (20.3 m\u00b3/s)",
+      "live_flow_m3s": 95.672,
       "flow_gauge": "kingston",
       "inputs": {
-        "rain_48h": 16.01,
-        "rain_7d": 29.81,
+        "rain_48h": 16.02,
+        "rain_7d": 29.82,
         "dry_days": 0,
         "season": "winter",
         "flow_m3s": 60.197,
         "cso_active_48h": true,
-        "cso_hours_48h": 187.3,
-        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(47.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
+        "cso_hours_48h": 177.3,
+        "cso_active_monitors": "Woking(5.5h); Ripley(48.0h); Weybridge(26.0h); Esher(4.1h); Leatherhead(48.0h); Hogsmill(7.8h); Windsor(37.9h); Ash Ridge (Wokingham)(live); Waterloo Crescent Outfall, Wokingham(live)",
         "upstream_ctx": {
           "walton_flow": 60.197,
           "wey_flow": 16.111,
@@ -301,9 +301,10 @@
           "wey_pct": 26.76379221555891,
           "mole_pct": 15.050583916142003,
           "wey_rising": true,
-          "mole_rising": false,
+          "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 25.873
+          "wey_flow_15min": 25.767,
+          "mole_flow_15min": 20.33
         }
       },
       "data_quality": {
@@ -311,7 +312,6 @@
         "flow_data_date": "2026-12-19",
         "data_lag_days": 2,
         "warnings": [
-          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -342,11 +342,15 @@
           {
             "date": "2026-12-20",
             "mm": 3.38
+          },
+          {
+            "date": "2026-12-21",
+            "mm": 0.02
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 25.873,
-        "flow_change_pct": 68,
+        "flow_m3s": 25.767,
+        "flow_change_pct": 56,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "surge"
@@ -355,7 +359,7 @@
         "catchment": "Mole",
         "joins": "the Thames at East Molesey, above Kingston",
         "rain_gauge": "Burstow rain (Mole catchment)",
-        "rain_5d_mm": 14.3,
+        "rain_5d_mm": 14.4,
         "rain_recent": [
           {
             "date": "2026-12-17",
@@ -371,15 +375,19 @@
           },
           {
             "date": "2026-12-20",
-            "mm": 1.47
+            "mm": 1.48
+          },
+          {
+            "date": "2026-12-21",
+            "mm": 0.08
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 9.06,
-        "flow_change_pct": 10,
+        "flow_m3s": 20.393,
+        "flow_change_pct": 94,
         "flow_window": "24h",
-        "flow_source": "daily",
-        "status": "rising"
+        "flow_source": "15min",
+        "status": "surge"
       },
       {
         "catchment": "Thames",
@@ -402,13 +410,17 @@
           {
             "date": "2026-12-20",
             "mm": 3.4
+          },
+          {
+            "date": "2026-12-21",
+            "mm": 0.0
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 37.031,
-        "flow_change_pct": 24,
+        "flow_m3s": 42.542,
+        "flow_change_pct": 16,
         "flow_window": "24h",
-        "flow_source": "daily",
+        "flow_source": "15min",
         "status": "rising"
       }
     ]
