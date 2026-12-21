@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-21** — updated 2026-12-21T18:03:16Z (model v3).
+Assessment for **2026-12-21** — updated 2026-12-21T21:02:41Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
 | 🔴 | **Walton Wharf** | RED | 86 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Chertsey** | RED | 63 m³/s | Heavy rain (16mm/48h) — only 5-20% safe<br>ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 97 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Kingston HMT** | RED | 97 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Ditton's Bend** | RED | 97 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Teddington** | RED | 97 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Hogsmill confluence** | RED | 97 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Minima Yacht Club** | RED | 97 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
+| 🔴 | **Chertsey** | RED | 61 m³/s | Heavy rain (16mm/48h) — only 5-20% safe<br>ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
+| 🔴 | **Kingston Albany Reach** | RED | 98 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
+| 🔴 | **Kingston HMT** | RED | 98 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
+| 🔴 | **Ditton's Bend** | RED | 98 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
+| 🔴 | **Teddington** | RED | 98 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
+| 🔴 | **Hogsmill confluence** | RED | 98 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
+| 🔴 | **Minima Yacht Club** | RED | 98 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
