@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-21** — updated 2026-12-21T21:02:41Z (model v3).
+Assessment for **2026-12-22** — updated 2026-12-22T00:06:12Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 86 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Chertsey** | RED | 61 m³/s | Heavy rain (16mm/48h) — only 5-20% safe<br>ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 98 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Kingston HMT** | RED | 98 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Ditton's Bend** | RED | 98 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Teddington** | RED | 98 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Hogsmill confluence** | RED | 98 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
-| 🔴 | **Minima Yacht Club** | RED | 98 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 5.5h, Ripley 44.0h, Weybridge 27.0h · Mole: Esher 4.1h, Leatherhead 48.0h · ThamesUpstream: Windsor 41.3h · rain 16mm/48h |
+| 🔴 | **Walton Wharf** | RED | — | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 2.5h, Ripley 44.0h, Weybridge 34.0h · ThamesUpstream: Windsor 41.2h · rain 6mm/48h |
+| 🔴 | **Chertsey** | RED | — | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 41.2h · rain 6mm/48h |
+| 🔴 | **Kingston Albany Reach** | RED | — | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 2.5h, Ripley 44.0h, Weybridge 34.0h · Mole: Leatherhead 48.0h, Esher (live) · ThamesUpstream: Windsor 41.2h · rain 6mm/48h |
+| 🔴 | **Kingston HMT** | RED | — | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 2.5h, Ripley 44.0h, Weybridge 34.0h · Mole: Leatherhead 48.0h, Esher (live) · ThamesUpstream: Windsor 41.2h · rain 6mm/48h |
+| 🔴 | **Ditton's Bend** | RED | — | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 2.5h, Ripley 44.0h, Weybridge 34.0h · Mole: Leatherhead 48.0h, Esher (live) · ThamesUpstream: Windsor 41.2h · rain 6mm/48h |
+| 🔴 | **Teddington** | RED | — | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 2.5h, Ripley 44.0h, Weybridge 34.0h · Mole: Leatherhead 48.0h, Esher (live) · ThamesUpstream: Windsor 41.2h · rain 6mm/48h |
+| 🔴 | **Hogsmill confluence** | RED | — | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 2.5h, Ripley 44.0h, Weybridge 34.0h · Mole: Leatherhead 48.0h, Esher (live) · ThamesUpstream: Windsor 41.2h · rain 6mm/48h |
+| 🔴 | **Minima Yacht Club** | RED | — | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 2.5h, Ripley 44.0h, Weybridge 34.0h · Mole: Leatherhead 48.0h, Esher (live) · ThamesUpstream: Windsor 41.2h · rain 6mm/48h |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
@@ -33,7 +33,7 @@ _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precauti
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey flat · Mole rising · Thames flat._
+_Upstream watch (tributary flow, last 24h): Wey flat · Mole flat · Thames rising._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
