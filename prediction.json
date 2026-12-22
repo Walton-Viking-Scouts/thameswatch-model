@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T12:05:03Z",
+  "generated_at": "2026-12-22T15:03:14Z",
   "assessment_date": "2026-12-22",
   "model_version": "v3",
   "sites": [
@@ -9,8 +9,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 ThamesUpstream: Windsor 30.2h \u00b7 rain 6mm/48h",
-      "live_flow_m3s": null,
+      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 ThamesUpstream: Windsor 30.3h \u00b7 rain 6mm/48h",
+      "live_flow_m3s": 56.926,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 6.32,
@@ -19,8 +19,8 @@
         "season": "winter",
         "flow_m3s": 83.14,
         "cso_active_48h": true,
-        "cso_hours_48h": 144.2,
-        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.2h); Ash Ridge (Wokingham)(live)",
+        "cso_hours_48h": 144.3,
+        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.3h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 83.14,
           "wey_flow": 24.737,
@@ -30,8 +30,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 22.365,
-          "mole_flow_15min": 13.897
+          "wey_flow_15min": 18.663,
+          "mole_flow_15min": 12.936
         }
       },
       "data_quality": {
@@ -48,8 +48,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 30.2h \u00b7 rain 6mm/48h",
-      "live_flow_m3s": 49.78,
+      "why_detail": "ThamesUpstream: Windsor 30.3h \u00b7 rain 6mm/48h",
+      "live_flow_m3s": null,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 6.32,
@@ -58,8 +58,8 @@
         "season": "winter",
         "flow_m3s": 83.14,
         "cso_active_48h": true,
-        "cso_hours_48h": 144.2,
-        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.2h); Ash Ridge (Wokingham)(live)",
+        "cso_hours_48h": 144.3,
+        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.3h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 83.14,
           "wey_flow": 24.737,
@@ -69,8 +69,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 22.365,
-          "mole_flow_15min": 13.897
+          "wey_flow_15min": 18.663,
+          "mole_flow_15min": 12.936
         }
       },
       "data_quality": {
@@ -87,8 +87,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.2h \u00b7 rain 6mm/48h",
-      "live_flow_m3s": 72.029,
+      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.3h \u00b7 rain 6mm/48h",
+      "live_flow_m3s": 57.334,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 6.32,
@@ -97,8 +97,8 @@
         "season": "winter",
         "flow_m3s": 83.14,
         "cso_active_48h": true,
-        "cso_hours_48h": 144.2,
-        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.2h); Ash Ridge (Wokingham)(live)",
+        "cso_hours_48h": 144.3,
+        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.3h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 83.14,
           "wey_flow": 24.737,
@@ -108,8 +108,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 22.365,
-          "mole_flow_15min": 13.897
+          "wey_flow_15min": 18.663,
+          "mole_flow_15min": 12.936
         }
       },
       "data_quality": {
@@ -126,8 +126,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.2h \u00b7 rain 6mm/48h",
-      "live_flow_m3s": 72.029,
+      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.3h \u00b7 rain 6mm/48h",
+      "live_flow_m3s": 57.334,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 6.32,
@@ -136,8 +136,8 @@
         "season": "winter",
         "flow_m3s": 83.14,
         "cso_active_48h": true,
-        "cso_hours_48h": 144.2,
-        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.2h); Ash Ridge (Wokingham)(live)",
+        "cso_hours_48h": 144.3,
+        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.3h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 83.14,
           "wey_flow": 24.737,
@@ -147,8 +147,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 22.365,
-          "mole_flow_15min": 13.897
+          "wey_flow_15min": 18.663,
+          "mole_flow_15min": 12.936
         }
       },
       "data_quality": {
@@ -165,8 +165,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.2h \u00b7 rain 6mm/48h",
-      "live_flow_m3s": 72.029,
+      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.3h \u00b7 rain 6mm/48h",
+      "live_flow_m3s": 57.334,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 6.32,
@@ -175,8 +175,8 @@
         "season": "winter",
         "flow_m3s": 83.14,
         "cso_active_48h": true,
-        "cso_hours_48h": 144.2,
-        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.2h); Ash Ridge (Wokingham)(live)",
+        "cso_hours_48h": 144.3,
+        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.3h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 83.14,
           "wey_flow": 24.737,
@@ -186,8 +186,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 22.365,
-          "mole_flow_15min": 13.897
+          "wey_flow_15min": 18.663,
+          "mole_flow_15min": 12.936
         }
       },
       "data_quality": {
@@ -204,8 +204,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.2h \u00b7 rain 6mm/48h",
-      "live_flow_m3s": 72.029,
+      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.3h \u00b7 rain 6mm/48h",
+      "live_flow_m3s": 57.334,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 6.32,
@@ -214,8 +214,8 @@
         "season": "winter",
         "flow_m3s": 83.14,
         "cso_active_48h": true,
-        "cso_hours_48h": 144.2,
-        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.2h); Ash Ridge (Wokingham)(live)",
+        "cso_hours_48h": 144.3,
+        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.3h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 83.14,
           "wey_flow": 24.737,
@@ -225,8 +225,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 22.365,
-          "mole_flow_15min": 13.897
+          "wey_flow_15min": 18.663,
+          "mole_flow_15min": 12.936
         }
       },
       "data_quality": {
@@ -243,8 +243,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.2h \u00b7 rain 6mm/48h",
-      "live_flow_m3s": 72.029,
+      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.3h \u00b7 rain 6mm/48h",
+      "live_flow_m3s": 57.334,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 6.32,
@@ -253,8 +253,8 @@
         "season": "winter",
         "flow_m3s": 83.14,
         "cso_active_48h": true,
-        "cso_hours_48h": 144.2,
-        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.2h); Ash Ridge (Wokingham)(live)",
+        "cso_hours_48h": 144.3,
+        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.3h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 83.14,
           "wey_flow": 24.737,
@@ -264,8 +264,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 22.365,
-          "mole_flow_15min": 13.897
+          "wey_flow_15min": 18.663,
+          "mole_flow_15min": 12.936
         }
       },
       "data_quality": {
@@ -282,8 +282,8 @@
       "level": "RED",
       "confidence": 100,
       "explanation": "Multiple river CSOs active (Mole, ThamesUpstream, Wey) \u2014 0% safe historically",
-      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.2h \u00b7 rain 6mm/48h",
-      "live_flow_m3s": 72.029,
+      "why_detail": "Wey: Woking 2.5h, Ripley 40.8h, Weybridge 22.8h \u00b7 Mole: Leatherhead 48.0h \u00b7 ThamesUpstream: Windsor 30.3h \u00b7 rain 6mm/48h",
+      "live_flow_m3s": 57.334,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 6.32,
@@ -292,8 +292,8 @@
         "season": "winter",
         "flow_m3s": 83.14,
         "cso_active_48h": true,
-        "cso_hours_48h": 144.2,
-        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.2h); Ash Ridge (Wokingham)(live)",
+        "cso_hours_48h": 144.3,
+        "cso_active_monitors": "Woking(2.5h); Ripley(40.8h); Weybridge(22.8h); Leatherhead(48.0h); Windsor(30.3h); Ash Ridge (Wokingham)(live)",
         "upstream_ctx": {
           "walton_flow": 83.14,
           "wey_flow": 24.737,
@@ -303,8 +303,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 22.365,
-          "mole_flow_15min": 13.897
+          "wey_flow_15min": 18.663,
+          "mole_flow_15min": 12.936
         }
       },
       "data_quality": {
@@ -345,12 +345,12 @@
           },
           {
             "date": "2026-12-22",
-            "mm": 0.0
+            "mm": 0.04
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 22.214,
-        "flow_change_pct": -14,
+        "flow_m3s": 18.663,
+        "flow_change_pct": -29,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "easing"
@@ -383,8 +383,8 @@
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 13.798,
-        "flow_change_pct": -39,
+        "flow_m3s": 12.858,
+        "flow_change_pct": -44,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "easing"
@@ -393,7 +393,7 @@
         "catchment": "Thames",
         "joins": "the stretch from upstream (Reading and beyond)",
         "rain_gauge": "Reading University rain (Thames upstream)",
-        "rain_5d_mm": 20.4,
+        "rain_5d_mm": 20.6,
         "rain_recent": [
           {
             "date": "2026-12-18",
@@ -413,15 +413,15 @@
           },
           {
             "date": "2026-12-22",
-            "mm": 0.0
+            "mm": 0.17
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 39.642,
-        "flow_change_pct": -2,
+        "flow_m3s": 35.782,
+        "flow_change_pct": -12,
         "flow_window": "24h",
         "flow_source": "15min",
-        "status": "flat"
+        "status": "easing"
       }
     ]
   },
