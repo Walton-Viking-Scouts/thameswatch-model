@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-24** — updated 2026-12-24T12:04:49Z (model v3).
+Assessment for **2026-12-24** — updated 2026-12-24T15:02:30Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 40 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
-| 🔴 | **Chertsey** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
-| 🔴 | **Kingston Albany Reach** | RED | 37 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
-| 🔴 | **Kingston HMT** | RED | 37 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
-| 🔴 | **Ditton's Bend** | RED | 37 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
-| 🔴 | **Teddington** | RED | 37 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
-| 🔴 | **Hogsmill confluence** | RED | 37 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
-| 🔴 | **Minima Yacht Club** | RED | 37 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
+| 🔴 | **Walton Wharf** | RED | 44 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
+| 🔴 | **Chertsey** | RED | 39 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
+| 🔴 | **Kingston Albany Reach** | RED | 25 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
+| 🔴 | **Kingston HMT** | RED | 25 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
+| 🔴 | **Ditton's Bend** | RED | 25 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
+| 🔴 | **Teddington** | RED | 25 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
+| 🔴 | **Hogsmill confluence** | RED | 25 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
+| 🔴 | **Minima Yacht Club** | RED | 25 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Ripley 7.0h · Mole: Leatherhead 15.2h · ThamesUpstream: Windsor 3.5h · rain 24mm/7d antecedent |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
@@ -33,7 +33,7 @@ _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precauti
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey easing · Mole easing · Thames flat._
+_Upstream watch (tributary flow, last 24h): Wey easing · Mole easing · Thames easing._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
