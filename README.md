@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-25** — updated 2026-12-25T15:03:17Z (model v3).
+Assessment for **2026-12-25** — updated 2026-12-25T18:03:45Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🟠 | **Walton Wharf** | AMBER | 42 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Walton Wharf** | AMBER | 41 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
 | 🟠 | **Chertsey** | AMBER | 36 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
-| 🟠 | **Kingston Albany Reach** | AMBER | 39 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
-| 🟠 | **Kingston HMT** | AMBER | 39 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
-| 🟠 | **Ditton's Bend** | AMBER | 39 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
-| 🟠 | **Teddington** | AMBER | 39 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
-| 🟠 | **Hogsmill confluence** | AMBER | 39 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
-| 🟠 | **Minima Yacht Club** | AMBER | 39 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Kingston Albany Reach** | AMBER | 43 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Kingston HMT** | AMBER | 43 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Ditton's Bend** | AMBER | 43 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Teddington** | AMBER | 43 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Hogsmill confluence** | AMBER | 43 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Minima Yacht Club** | AMBER | 43 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
 
 **0 🟢 GREEN · 8 🟠 AMBER · 0 🔴 RED**
 
@@ -33,7 +33,7 @@ _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precauti
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey easing · Mole easing · Thames flat._
+_Upstream watch (tributary flow, last 24h): Wey flat · Mole easing · Thames flat._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
