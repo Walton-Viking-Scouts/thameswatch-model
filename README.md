@@ -14,20 +14,20 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-25** — updated 2026-12-25T03:03:45Z (model v3).
+Assessment for **2026-12-25** — updated 2026-12-25T06:03:57Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
 | 🟠 | **Walton Wharf** | AMBER | 41 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
-| 🟠 | **Chertsey** | AMBER | 37 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
-| 🔴 | **Kingston Albany Reach** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Kingston HMT** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Ditton's Bend** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Teddington** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Hogsmill confluence** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Minima Yacht Club** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
+| 🟠 | **Chertsey** | AMBER | 36 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Kingston Albany Reach** | AMBER | 40 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Kingston HMT** | AMBER | 40 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Ditton's Bend** | AMBER | 40 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Teddington** | AMBER | 40 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Hogsmill confluence** | AMBER | 40 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Minima Yacht Club** | AMBER | 40 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
 
-**0 🟢 GREEN · 2 🟠 AMBER · 6 🔴 RED**
+**0 🟢 GREEN · 8 🟠 AMBER · 0 🔴 RED**
 
 _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precautions_
 
