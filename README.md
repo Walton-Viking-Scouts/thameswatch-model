@@ -14,26 +14,26 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-25** — updated 2026-12-25T00:06:17Z (model v3).
+Assessment for **2026-12-25** — updated 2026-12-25T03:03:45Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | — | Autumn/winter + CSO active — only 10-14% safe<br>Wey: Ripley (live) · rain 23mm/7d antecedent |
-| 🟠 | **Chertsey** | AMBER | 38 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
-| 🔴 | **Kingston Albany Reach** | RED | — | Multiple river CSOs active (Mole, Wey) — 0% safe historically<br>Wey: Ripley (live) · Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Kingston HMT** | RED | — | Multiple river CSOs active (Mole, Wey) — 0% safe historically<br>Wey: Ripley (live) · Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Ditton's Bend** | RED | — | Multiple river CSOs active (Mole, Wey) — 0% safe historically<br>Wey: Ripley (live) · Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Teddington** | RED | — | Multiple river CSOs active (Mole, Wey) — 0% safe historically<br>Wey: Ripley (live) · Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Hogsmill confluence** | RED | — | Multiple river CSOs active (Mole, Wey) — 0% safe historically<br>Wey: Ripley (live) · Mole: Leatherhead (live) · rain 23mm/7d antecedent |
-| 🔴 | **Minima Yacht Club** | RED | — | Multiple river CSOs active (Mole, Wey) — 0% safe historically<br>Wey: Ripley (live) · Mole: Leatherhead (live) · rain 23mm/7d antecedent |
+| 🟠 | **Walton Wharf** | AMBER | 41 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🟠 | **Chertsey** | AMBER | 37 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 23mm/7d antecedent |
+| 🔴 | **Kingston Albany Reach** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
+| 🔴 | **Kingston HMT** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
+| 🔴 | **Ditton's Bend** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
+| 🔴 | **Teddington** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
+| 🔴 | **Hogsmill confluence** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
+| 🔴 | **Minima Yacht Club** | RED | 40 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>Mole: Leatherhead (live) · rain 23mm/7d antecedent |
 
-**0 🟢 GREEN · 1 🟠 AMBER · 7 🔴 RED**
+**0 🟢 GREEN · 2 🟠 AMBER · 6 🔴 RED**
 
 _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precautions_
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey easing · Mole easing · Thames easing._
+_Upstream watch (tributary flow, last 24h): Wey easing · Mole easing · Thames flat._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
