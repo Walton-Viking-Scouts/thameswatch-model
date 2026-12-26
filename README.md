@@ -14,20 +14,20 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-26** — updated 2026-12-26T18:03:15Z (model v3).
+Assessment for **2026-12-26** — updated 2026-12-26T21:02:48Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🟠 | **Walton Wharf** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 20mm/7d antecedent |
-| 🟠 | **Chertsey** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 20mm/7d antecedent |
-| 🟠 | **Kingston Albany Reach** | AMBER | 23 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 20mm/7d antecedent |
-| 🟠 | **Kingston HMT** | AMBER | 23 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 20mm/7d antecedent |
-| 🟠 | **Ditton's Bend** | AMBER | 23 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 20mm/7d antecedent |
-| 🟠 | **Teddington** | AMBER | 23 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 20mm/7d antecedent |
-| 🟠 | **Hogsmill confluence** | AMBER | 23 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 20mm/7d antecedent |
-| 🟠 | **Minima Yacht Club** | AMBER | 23 m³/s | Autumn/winter — only 32% safe even when dry, test first<br>rain 20mm/7d antecedent |
+| 🔴 | **Walton Wharf** | RED | 34 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor (live) · rain 20mm/7d antecedent |
+| 🔴 | **Chertsey** | RED | 32 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor (live) · rain 20mm/7d antecedent |
+| 🔴 | **Kingston Albany Reach** | RED | 30 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor (live) · rain 20mm/7d antecedent |
+| 🔴 | **Kingston HMT** | RED | 30 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor (live) · rain 20mm/7d antecedent |
+| 🔴 | **Ditton's Bend** | RED | 30 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor (live) · rain 20mm/7d antecedent |
+| 🔴 | **Teddington** | RED | 30 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor (live) · rain 20mm/7d antecedent |
+| 🔴 | **Hogsmill confluence** | RED | 30 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor (live) · rain 20mm/7d antecedent |
+| 🔴 | **Minima Yacht Club** | RED | 30 m³/s | Autumn/winter + CSO active — only 10-14% safe<br>ThamesUpstream: Windsor (live) · rain 20mm/7d antecedent |
 
-**0 🟢 GREEN · 8 🟠 AMBER · 0 🔴 RED**
+**0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
 _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precautions_
 
