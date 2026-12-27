@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-27** — updated 2026-12-27T12:05:34Z (model v3).
+Assessment for **2026-12-27** — updated 2026-12-27T15:02:35Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 38 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h · Wey flow rising (9.0 m³/s) |
-| 🔴 | **Chertsey** | RED | — | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 34 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h · Wey flow rising (9.0 m³/s) |
-| 🔴 | **Kingston HMT** | RED | 34 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h · Wey flow rising (9.0 m³/s) |
-| 🔴 | **Ditton's Bend** | RED | 34 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h · Wey flow rising (9.0 m³/s) |
-| 🔴 | **Teddington** | RED | 34 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h · Wey flow rising (9.0 m³/s) |
-| 🔴 | **Hogsmill confluence** | RED | 34 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h · Wey flow rising (9.0 m³/s) |
-| 🔴 | **Minima Yacht Club** | RED | 34 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h · Wey flow rising (9.0 m³/s) |
+| 🔴 | **Walton Wharf** | RED | 39 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h |
+| 🔴 | **Chertsey** | RED | 35 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h |
+| 🔴 | **Kingston Albany Reach** | RED | 33 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h |
+| 🔴 | **Kingston HMT** | RED | 33 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h |
+| 🔴 | **Ditton's Bend** | RED | 33 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h |
+| 🔴 | **Teddington** | RED | 33 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h |
+| 🔴 | **Hogsmill confluence** | RED | 33 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h |
+| 🔴 | **Minima Yacht Club** | RED | 33 m³/s | Rain today + CSO discharging upstream — only 11% safe<br>ThamesUpstream: Windsor 1.4h · rain 5mm/48h |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
@@ -33,7 +33,7 @@ _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precauti
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey surge · Mole flat · Thames flat._
+_Upstream watch (tributary flow, last 24h): Wey rising · Mole flat · Thames easing._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
