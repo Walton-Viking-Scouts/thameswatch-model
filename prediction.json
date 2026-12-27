@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T09:03:28Z",
+  "generated_at": "2026-12-27T12:05:34Z",
   "assessment_date": "2026-12-27",
   "model_version": "v3",
   "sites": [
@@ -9,8 +9,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 37.044,
+      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h \u00b7 Wey flow rising (9.0 m\u00b3/s)",
+      "live_flow_m3s": 38.181,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 4.57,
@@ -27,11 +27,11 @@
           "mole_flow": 4.736,
           "wey_pct": 22.491043823919128,
           "mole_pct": 11.620945183294891,
-          "wey_rising": false,
+          "wey_rising": true,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.197,
-          "mole_flow_15min": 4.213
+          "wey_flow_15min": 8.965,
+          "mole_flow_15min": 4.233
         }
       },
       "data_quality": {
@@ -49,7 +49,7 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 34.556,
+      "live_flow_m3s": null,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 4.57,
@@ -66,11 +66,11 @@
           "mole_flow": 4.736,
           "wey_pct": 22.491043823919128,
           "mole_pct": 11.620945183294891,
-          "wey_rising": false,
+          "wey_rising": true,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.197,
-          "mole_flow_15min": 4.213
+          "wey_flow_15min": 8.965,
+          "mole_flow_15min": 4.233
         }
       },
       "data_quality": {
@@ -87,8 +87,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 31.346,
+      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h \u00b7 Wey flow rising (9.0 m\u00b3/s)",
+      "live_flow_m3s": 33.895,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -105,11 +105,11 @@
           "mole_flow": 4.736,
           "wey_pct": 22.491043823919128,
           "mole_pct": 11.620945183294891,
-          "wey_rising": false,
+          "wey_rising": true,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.197,
-          "mole_flow_15min": 4.213
+          "wey_flow_15min": 8.965,
+          "mole_flow_15min": 4.233
         }
       },
       "data_quality": {
@@ -126,8 +126,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 31.346,
+      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h \u00b7 Wey flow rising (9.0 m\u00b3/s)",
+      "live_flow_m3s": 33.895,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -144,11 +144,11 @@
           "mole_flow": 4.736,
           "wey_pct": 22.491043823919128,
           "mole_pct": 11.620945183294891,
-          "wey_rising": false,
+          "wey_rising": true,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.197,
-          "mole_flow_15min": 4.213
+          "wey_flow_15min": 8.965,
+          "mole_flow_15min": 4.233
         }
       },
       "data_quality": {
@@ -165,8 +165,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 31.346,
+      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h \u00b7 Wey flow rising (9.0 m\u00b3/s)",
+      "live_flow_m3s": 33.895,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -183,11 +183,11 @@
           "mole_flow": 4.736,
           "wey_pct": 22.491043823919128,
           "mole_pct": 11.620945183294891,
-          "wey_rising": false,
+          "wey_rising": true,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.197,
-          "mole_flow_15min": 4.213
+          "wey_flow_15min": 8.965,
+          "mole_flow_15min": 4.233
         }
       },
       "data_quality": {
@@ -204,8 +204,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 31.346,
+      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h \u00b7 Wey flow rising (9.0 m\u00b3/s)",
+      "live_flow_m3s": 33.895,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -222,11 +222,11 @@
           "mole_flow": 4.736,
           "wey_pct": 22.491043823919128,
           "mole_pct": 11.620945183294891,
-          "wey_rising": false,
+          "wey_rising": true,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.197,
-          "mole_flow_15min": 4.213
+          "wey_flow_15min": 8.965,
+          "mole_flow_15min": 4.233
         }
       },
       "data_quality": {
@@ -243,8 +243,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 31.346,
+      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h \u00b7 Wey flow rising (9.0 m\u00b3/s)",
+      "live_flow_m3s": 33.895,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -261,11 +261,11 @@
           "mole_flow": 4.736,
           "wey_pct": 22.491043823919128,
           "mole_pct": 11.620945183294891,
-          "wey_rising": false,
+          "wey_rising": true,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.197,
-          "mole_flow_15min": 4.213
+          "wey_flow_15min": 8.965,
+          "mole_flow_15min": 4.233
         }
       },
       "data_quality": {
@@ -282,8 +282,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 31.346,
+      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h \u00b7 Wey flow rising (9.0 m\u00b3/s)",
+      "live_flow_m3s": 33.895,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -300,11 +300,11 @@
           "mole_flow": 4.736,
           "wey_pct": 22.491043823919128,
           "mole_pct": 11.620945183294891,
-          "wey_rising": false,
+          "wey_rising": true,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 9.197,
-          "mole_flow_15min": 4.213
+          "wey_flow_15min": 8.965,
+          "mole_flow_15min": 4.233
         }
       },
       "data_quality": {
@@ -345,15 +345,15 @@
           },
           {
             "date": "2026-12-27",
-            "mm": 0.11
+            "mm": 0.13
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 9.197,
-        "flow_change_pct": 19,
+        "flow_m3s": 8.949,
+        "flow_change_pct": 40,
         "flow_window": "24h",
         "flow_source": "15min",
-        "status": "rising"
+        "status": "surge"
       },
       {
         "catchment": "Mole",
@@ -379,12 +379,12 @@
           },
           {
             "date": "2026-12-27",
-            "mm": 0.04
+            "mm": 0.05
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 4.207,
-        "flow_change_pct": -4,
+        "flow_m3s": 4.226,
+        "flow_change_pct": 1,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
@@ -413,11 +413,11 @@
           },
           {
             "date": "2026-12-27",
-            "mm": 0.01
+            "mm": 0.03
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 27.568,
+        "flow_m3s": 27.209,
         "flow_change_pct": -5,
         "flow_window": "24h",
         "flow_source": "15min",
