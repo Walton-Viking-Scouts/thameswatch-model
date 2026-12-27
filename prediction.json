@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:06:23Z",
+  "generated_at": "2026-12-27T03:02:45Z",
   "assessment_date": "2026-12-27",
   "model_version": "v3",
   "sites": [
@@ -9,8 +9,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 34.275,
+      "why_detail": "ThamesUpstream: Windsor (live) \u00b7 rain 5mm/48h",
+      "live_flow_m3s": 34.391,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 4.57,
@@ -19,8 +19,8 @@
         "season": "winter",
         "flow_m3s": 40.754,
         "cso_active_48h": true,
-        "cso_hours_48h": 1.4,
-        "cso_active_monitors": "Windsor(1.4h)",
+        "cso_hours_48h": 0.0,
+        "cso_active_monitors": "Windsor(live)",
         "upstream_ctx": {
           "walton_flow": 40.754,
           "wey_flow": 9.166,
@@ -29,7 +29,9 @@
           "mole_pct": 11.620945183294891,
           "wey_rising": false,
           "mole_rising": false,
-          "surge_source": "daily"
+          "surge_source": "15min-live",
+          "wey_flow_15min": 8.898,
+          "mole_flow_15min": 4.18
         }
       },
       "data_quality": {
@@ -37,8 +39,6 @@
         "flow_data_date": "2026-12-25",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3090TH-flow-water-i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A28Z&_sorted=",
-          "15-min mole surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3290TH-flow--i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A51Z&_sorted=",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -48,8 +48,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": null,
+      "why_detail": "ThamesUpstream: Windsor (live) \u00b7 rain 5mm/48h",
+      "live_flow_m3s": 31.961,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 4.57,
@@ -58,8 +58,8 @@
         "season": "winter",
         "flow_m3s": 40.754,
         "cso_active_48h": true,
-        "cso_hours_48h": 1.4,
-        "cso_active_monitors": "Windsor(1.4h)",
+        "cso_hours_48h": 0.0,
+        "cso_active_monitors": "Windsor(live)",
         "upstream_ctx": {
           "walton_flow": 40.754,
           "wey_flow": 9.166,
@@ -68,7 +68,9 @@
           "mole_pct": 11.620945183294891,
           "wey_rising": false,
           "mole_rising": false,
-          "surge_source": "daily"
+          "surge_source": "15min-live",
+          "wey_flow_15min": 8.898,
+          "mole_flow_15min": 4.18
         }
       },
       "data_quality": {
@@ -76,8 +78,6 @@
         "flow_data_date": "2026-12-25",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3090TH-flow-water-i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A28Z&_sorted=",
-          "15-min mole surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3290TH-flow--i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A51Z&_sorted=",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -87,8 +87,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 30.248,
+      "why_detail": "ThamesUpstream: Windsor (live) \u00b7 rain 5mm/48h",
+      "live_flow_m3s": 30.23,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -97,8 +97,8 @@
         "season": "winter",
         "flow_m3s": 40.754,
         "cso_active_48h": true,
-        "cso_hours_48h": 1.4,
-        "cso_active_monitors": "Windsor(1.4h)",
+        "cso_hours_48h": 0.0,
+        "cso_active_monitors": "Windsor(live)",
         "upstream_ctx": {
           "walton_flow": 40.754,
           "wey_flow": 9.166,
@@ -107,7 +107,9 @@
           "mole_pct": 11.620945183294891,
           "wey_rising": false,
           "mole_rising": false,
-          "surge_source": "daily"
+          "surge_source": "15min-live",
+          "wey_flow_15min": 8.898,
+          "mole_flow_15min": 4.18
         }
       },
       "data_quality": {
@@ -115,8 +117,6 @@
         "flow_data_date": "2026-12-25",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3090TH-flow-water-i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A28Z&_sorted=",
-          "15-min mole surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3290TH-flow--i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A51Z&_sorted=",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -126,8 +126,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 30.248,
+      "why_detail": "ThamesUpstream: Windsor (live) \u00b7 rain 5mm/48h",
+      "live_flow_m3s": 30.23,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -136,8 +136,8 @@
         "season": "winter",
         "flow_m3s": 40.754,
         "cso_active_48h": true,
-        "cso_hours_48h": 1.4,
-        "cso_active_monitors": "Windsor(1.4h)",
+        "cso_hours_48h": 0.0,
+        "cso_active_monitors": "Windsor(live)",
         "upstream_ctx": {
           "walton_flow": 40.754,
           "wey_flow": 9.166,
@@ -146,7 +146,9 @@
           "mole_pct": 11.620945183294891,
           "wey_rising": false,
           "mole_rising": false,
-          "surge_source": "daily"
+          "surge_source": "15min-live",
+          "wey_flow_15min": 8.898,
+          "mole_flow_15min": 4.18
         }
       },
       "data_quality": {
@@ -154,8 +156,6 @@
         "flow_data_date": "2026-12-25",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3090TH-flow-water-i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A28Z&_sorted=",
-          "15-min mole surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3290TH-flow--i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A51Z&_sorted=",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -165,8 +165,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 30.248,
+      "why_detail": "ThamesUpstream: Windsor (live) \u00b7 rain 5mm/48h",
+      "live_flow_m3s": 30.23,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -175,8 +175,8 @@
         "season": "winter",
         "flow_m3s": 40.754,
         "cso_active_48h": true,
-        "cso_hours_48h": 1.4,
-        "cso_active_monitors": "Windsor(1.4h)",
+        "cso_hours_48h": 0.0,
+        "cso_active_monitors": "Windsor(live)",
         "upstream_ctx": {
           "walton_flow": 40.754,
           "wey_flow": 9.166,
@@ -185,7 +185,9 @@
           "mole_pct": 11.620945183294891,
           "wey_rising": false,
           "mole_rising": false,
-          "surge_source": "daily"
+          "surge_source": "15min-live",
+          "wey_flow_15min": 8.898,
+          "mole_flow_15min": 4.18
         }
       },
       "data_quality": {
@@ -193,8 +195,6 @@
         "flow_data_date": "2026-12-25",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3090TH-flow-water-i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A28Z&_sorted=",
-          "15-min mole surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3290TH-flow--i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A51Z&_sorted=",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -204,8 +204,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 30.248,
+      "why_detail": "ThamesUpstream: Windsor (live) \u00b7 rain 5mm/48h",
+      "live_flow_m3s": 30.23,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -214,8 +214,8 @@
         "season": "winter",
         "flow_m3s": 40.754,
         "cso_active_48h": true,
-        "cso_hours_48h": 1.4,
-        "cso_active_monitors": "Windsor(1.4h)",
+        "cso_hours_48h": 0.0,
+        "cso_active_monitors": "Windsor(live)",
         "upstream_ctx": {
           "walton_flow": 40.754,
           "wey_flow": 9.166,
@@ -224,7 +224,9 @@
           "mole_pct": 11.620945183294891,
           "wey_rising": false,
           "mole_rising": false,
-          "surge_source": "daily"
+          "surge_source": "15min-live",
+          "wey_flow_15min": 8.898,
+          "mole_flow_15min": 4.18
         }
       },
       "data_quality": {
@@ -232,8 +234,6 @@
         "flow_data_date": "2026-12-25",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3090TH-flow-water-i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A28Z&_sorted=",
-          "15-min mole surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3290TH-flow--i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A51Z&_sorted=",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -243,8 +243,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 30.248,
+      "why_detail": "ThamesUpstream: Windsor (live) \u00b7 rain 5mm/48h",
+      "live_flow_m3s": 30.23,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -253,8 +253,8 @@
         "season": "winter",
         "flow_m3s": 40.754,
         "cso_active_48h": true,
-        "cso_hours_48h": 1.4,
-        "cso_active_monitors": "Windsor(1.4h)",
+        "cso_hours_48h": 0.0,
+        "cso_active_monitors": "Windsor(live)",
         "upstream_ctx": {
           "walton_flow": 40.754,
           "wey_flow": 9.166,
@@ -263,7 +263,9 @@
           "mole_pct": 11.620945183294891,
           "wey_rising": false,
           "mole_rising": false,
-          "surge_source": "daily"
+          "surge_source": "15min-live",
+          "wey_flow_15min": 8.898,
+          "mole_flow_15min": 4.18
         }
       },
       "data_quality": {
@@ -271,8 +273,6 @@
         "flow_data_date": "2026-12-25",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3090TH-flow-water-i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A28Z&_sorted=",
-          "15-min mole surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3290TH-flow--i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A51Z&_sorted=",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -282,8 +282,8 @@
       "level": "RED",
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
-      "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 30.248,
+      "why_detail": "ThamesUpstream: Windsor (live) \u00b7 rain 5mm/48h",
+      "live_flow_m3s": 30.23,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
@@ -292,8 +292,8 @@
         "season": "winter",
         "flow_m3s": 40.754,
         "cso_active_48h": true,
-        "cso_hours_48h": 1.4,
-        "cso_active_monitors": "Windsor(1.4h)",
+        "cso_hours_48h": 0.0,
+        "cso_active_monitors": "Windsor(live)",
         "upstream_ctx": {
           "walton_flow": 40.754,
           "wey_flow": 9.166,
@@ -302,7 +302,9 @@
           "mole_pct": 11.620945183294891,
           "wey_rising": false,
           "mole_rising": false,
-          "surge_source": "daily"
+          "surge_source": "15min-live",
+          "wey_flow_15min": 8.898,
+          "mole_flow_15min": 4.18
         }
       },
       "data_quality": {
@@ -310,8 +312,6 @@
         "flow_data_date": "2026-12-25",
         "data_lag_days": 2,
         "warnings": [
-          "15-min wey surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3090TH-flow-water-i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A28Z&_sorted=",
-          "15-min mole surge check failed: 503 Server Error: Service Temporarily Unavailable for url: https://environment.data.gov.uk/flood-monitoring/id/measures/3290TH-flow--i-15_min-m3_s/readings?since=2026-12-24T17%3A04%3A51Z&_sorted=",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -325,7 +325,7 @@
         "catchment": "Wey",
         "joins": "the Thames at Weybridge, above Walton",
         "rain_gauge": "Cranleigh rain (Wey catchment)",
-        "rain_5d_mm": 5.2,
+        "rain_5d_mm": 5.3,
         "rain_recent": [
           {
             "date": "2026-12-23",
@@ -341,12 +341,16 @@
           },
           {
             "date": "2026-12-26",
-            "mm": 4.85
+            "mm": 4.86
+          },
+          {
+            "date": "2026-12-27",
+            "mm": 0.03
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 8.353,
-        "flow_change_pct": -8,
+        "flow_m3s": 8.898,
+        "flow_change_pct": 3,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
@@ -372,14 +376,18 @@
           {
             "date": "2026-12-26",
             "mm": 2.61
+          },
+          {
+            "date": "2026-12-27",
+            "mm": 0.01
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 4.11,
-        "flow_change_pct": -11,
+        "flow_m3s": 4.18,
+        "flow_change_pct": -8,
         "flow_window": "24h",
         "flow_source": "15min",
-        "status": "easing"
+        "status": "flat"
       },
       {
         "catchment": "Thames",
@@ -402,10 +410,14 @@
           {
             "date": "2026-12-26",
             "mm": 3.29
+          },
+          {
+            "date": "2026-12-27",
+            "mm": 0.0
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 27.95,
+        "flow_m3s": 27.833,
         "flow_change_pct": -6,
         "flow_window": "24h",
         "flow_source": "15min",
