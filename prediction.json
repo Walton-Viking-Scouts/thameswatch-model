@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T18:04:12Z",
+  "generated_at": "2026-12-27T21:03:55Z",
   "assessment_date": "2026-12-27",
   "model_version": "v3",
   "sites": [
@@ -10,36 +10,35 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 37.146,
+      "live_flow_m3s": null,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 4.57,
         "rain_7d": 10.91,
         "dry_days": 0,
         "season": "winter",
-        "flow_m3s": 40.754,
+        "flow_m3s": 33.221,
         "cso_active_48h": true,
         "cso_hours_48h": 1.4,
         "cso_active_monitors": "Windsor(1.4h)",
         "upstream_ctx": {
-          "walton_flow": 40.754,
-          "wey_flow": 9.166,
-          "mole_flow": 4.736,
-          "wey_pct": 22.491043823919128,
-          "mole_pct": 11.620945183294891,
+          "walton_flow": 33.221,
+          "wey_flow": 7.792,
+          "mole_flow": 4.172,
+          "wey_pct": 23.45504349658349,
+          "mole_pct": 12.558321543601938,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 8.453,
-          "mole_flow_15min": 4.077
+          "wey_flow_15min": 8.628
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-25",
-        "data_lag_days": 2,
+        "flow_data_date": "2026-12-26",
+        "data_lag_days": 1,
         "warnings": [
-          "flow data 2 day(s) behind assessment date"
+          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)"
         ]
       }
     },
@@ -49,36 +48,35 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 34.239,
+      "live_flow_m3s": null,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 4.57,
         "rain_7d": 10.91,
         "dry_days": 0,
         "season": "winter",
-        "flow_m3s": 40.754,
+        "flow_m3s": 33.221,
         "cso_active_48h": true,
         "cso_hours_48h": 1.4,
         "cso_active_monitors": "Windsor(1.4h)",
         "upstream_ctx": {
-          "walton_flow": 40.754,
-          "wey_flow": 9.166,
-          "mole_flow": 4.736,
-          "wey_pct": 22.491043823919128,
-          "mole_pct": 11.620945183294891,
+          "walton_flow": 33.221,
+          "wey_flow": 7.792,
+          "mole_flow": 4.172,
+          "wey_pct": 23.45504349658349,
+          "mole_pct": 12.558321543601938,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 8.453,
-          "mole_flow_15min": 4.077
+          "wey_flow_15min": 8.628
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-25",
-        "data_lag_days": 2,
+        "flow_data_date": "2026-12-26",
+        "data_lag_days": 1,
         "warnings": [
-          "flow data 2 day(s) behind assessment date"
+          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)"
         ]
       }
     },
@@ -88,36 +86,35 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 12.395,
+      "live_flow_m3s": null,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
         "rain_7d": 10.91,
         "dry_days": 0,
         "season": "winter",
-        "flow_m3s": 40.754,
+        "flow_m3s": 33.221,
         "cso_active_48h": true,
         "cso_hours_48h": 1.4,
         "cso_active_monitors": "Windsor(1.4h)",
         "upstream_ctx": {
-          "walton_flow": 40.754,
-          "wey_flow": 9.166,
-          "mole_flow": 4.736,
-          "wey_pct": 22.491043823919128,
-          "mole_pct": 11.620945183294891,
+          "walton_flow": 33.221,
+          "wey_flow": 7.792,
+          "mole_flow": 4.172,
+          "wey_pct": 23.45504349658349,
+          "mole_pct": 12.558321543601938,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 8.453,
-          "mole_flow_15min": 4.077
+          "wey_flow_15min": 8.628
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-25",
-        "data_lag_days": 2,
+        "flow_data_date": "2026-12-26",
+        "data_lag_days": 1,
         "warnings": [
-          "flow data 2 day(s) behind assessment date"
+          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)"
         ]
       }
     },
@@ -127,36 +124,35 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 12.395,
+      "live_flow_m3s": null,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
         "rain_7d": 10.91,
         "dry_days": 0,
         "season": "winter",
-        "flow_m3s": 40.754,
+        "flow_m3s": 33.221,
         "cso_active_48h": true,
         "cso_hours_48h": 1.4,
         "cso_active_monitors": "Windsor(1.4h)",
         "upstream_ctx": {
-          "walton_flow": 40.754,
-          "wey_flow": 9.166,
-          "mole_flow": 4.736,
-          "wey_pct": 22.491043823919128,
-          "mole_pct": 11.620945183294891,
+          "walton_flow": 33.221,
+          "wey_flow": 7.792,
+          "mole_flow": 4.172,
+          "wey_pct": 23.45504349658349,
+          "mole_pct": 12.558321543601938,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 8.453,
-          "mole_flow_15min": 4.077
+          "wey_flow_15min": 8.628
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-25",
-        "data_lag_days": 2,
+        "flow_data_date": "2026-12-26",
+        "data_lag_days": 1,
         "warnings": [
-          "flow data 2 day(s) behind assessment date"
+          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)"
         ]
       }
     },
@@ -166,36 +162,35 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 12.395,
+      "live_flow_m3s": null,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
         "rain_7d": 10.91,
         "dry_days": 0,
         "season": "winter",
-        "flow_m3s": 40.754,
+        "flow_m3s": 33.221,
         "cso_active_48h": true,
         "cso_hours_48h": 1.4,
         "cso_active_monitors": "Windsor(1.4h)",
         "upstream_ctx": {
-          "walton_flow": 40.754,
-          "wey_flow": 9.166,
-          "mole_flow": 4.736,
-          "wey_pct": 22.491043823919128,
-          "mole_pct": 11.620945183294891,
+          "walton_flow": 33.221,
+          "wey_flow": 7.792,
+          "mole_flow": 4.172,
+          "wey_pct": 23.45504349658349,
+          "mole_pct": 12.558321543601938,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 8.453,
-          "mole_flow_15min": 4.077
+          "wey_flow_15min": 8.628
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-25",
-        "data_lag_days": 2,
+        "flow_data_date": "2026-12-26",
+        "data_lag_days": 1,
         "warnings": [
-          "flow data 2 day(s) behind assessment date"
+          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)"
         ]
       }
     },
@@ -205,36 +200,35 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 12.395,
+      "live_flow_m3s": null,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
         "rain_7d": 10.91,
         "dry_days": 0,
         "season": "winter",
-        "flow_m3s": 40.754,
+        "flow_m3s": 33.221,
         "cso_active_48h": true,
         "cso_hours_48h": 1.4,
         "cso_active_monitors": "Windsor(1.4h)",
         "upstream_ctx": {
-          "walton_flow": 40.754,
-          "wey_flow": 9.166,
-          "mole_flow": 4.736,
-          "wey_pct": 22.491043823919128,
-          "mole_pct": 11.620945183294891,
+          "walton_flow": 33.221,
+          "wey_flow": 7.792,
+          "mole_flow": 4.172,
+          "wey_pct": 23.45504349658349,
+          "mole_pct": 12.558321543601938,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 8.453,
-          "mole_flow_15min": 4.077
+          "wey_flow_15min": 8.628
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-25",
-        "data_lag_days": 2,
+        "flow_data_date": "2026-12-26",
+        "data_lag_days": 1,
         "warnings": [
-          "flow data 2 day(s) behind assessment date"
+          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)"
         ]
       }
     },
@@ -244,36 +238,35 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 12.395,
+      "live_flow_m3s": null,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
         "rain_7d": 10.91,
         "dry_days": 0,
         "season": "winter",
-        "flow_m3s": 40.754,
+        "flow_m3s": 33.221,
         "cso_active_48h": true,
         "cso_hours_48h": 1.4,
         "cso_active_monitors": "Windsor(1.4h)",
         "upstream_ctx": {
-          "walton_flow": 40.754,
-          "wey_flow": 9.166,
-          "mole_flow": 4.736,
-          "wey_pct": 22.491043823919128,
-          "mole_pct": 11.620945183294891,
+          "walton_flow": 33.221,
+          "wey_flow": 7.792,
+          "mole_flow": 4.172,
+          "wey_pct": 23.45504349658349,
+          "mole_pct": 12.558321543601938,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 8.453,
-          "mole_flow_15min": 4.077
+          "wey_flow_15min": 8.628
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-25",
-        "data_lag_days": 2,
+        "flow_data_date": "2026-12-26",
+        "data_lag_days": 1,
         "warnings": [
-          "flow data 2 day(s) behind assessment date"
+          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)"
         ]
       }
     },
@@ -283,36 +276,35 @@
       "confidence": 89,
       "explanation": "Rain today + CSO discharging upstream \u2014 only 11% safe",
       "why_detail": "ThamesUpstream: Windsor 1.4h \u00b7 rain 5mm/48h",
-      "live_flow_m3s": 12.395,
+      "live_flow_m3s": null,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 4.57,
         "rain_7d": 10.91,
         "dry_days": 0,
         "season": "winter",
-        "flow_m3s": 40.754,
+        "flow_m3s": 33.221,
         "cso_active_48h": true,
         "cso_hours_48h": 1.4,
         "cso_active_monitors": "Windsor(1.4h)",
         "upstream_ctx": {
-          "walton_flow": 40.754,
-          "wey_flow": 9.166,
-          "mole_flow": 4.736,
-          "wey_pct": 22.491043823919128,
-          "mole_pct": 11.620945183294891,
+          "walton_flow": 33.221,
+          "wey_flow": 7.792,
+          "mole_flow": 4.172,
+          "wey_pct": 23.45504349658349,
+          "mole_pct": 12.558321543601938,
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 8.453,
-          "mole_flow_15min": 4.077
+          "wey_flow_15min": 8.628
         }
       },
       "data_quality": {
         "rain_station": "hogsmill_rain",
-        "flow_data_date": "2026-12-25",
-        "data_lag_days": 2,
+        "flow_data_date": "2026-12-26",
+        "data_lag_days": 1,
         "warnings": [
-          "flow data 2 day(s) behind assessment date"
+          "15-min mole surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)"
         ]
       }
     }
@@ -349,8 +341,8 @@
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 8.483,
-        "flow_change_pct": 15,
+        "flow_m3s": 8.625,
+        "flow_change_pct": 11,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "rising"
@@ -383,8 +375,8 @@
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 4.08,
-        "flow_change_pct": -1,
+        "flow_m3s": 4.204,
+        "flow_change_pct": 3,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
@@ -417,11 +409,11 @@
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 21.911,
-        "flow_change_pct": -23,
+        "flow_m3s": 28.155,
+        "flow_change_pct": -5,
         "flow_window": "24h",
-        "flow_source": "15min",
-        "status": "easing"
+        "flow_source": "daily",
+        "status": "flat"
       }
     ]
   },
