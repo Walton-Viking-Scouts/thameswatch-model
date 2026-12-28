@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-28** — updated 2026-12-28T15:02:41Z (model v3).
+Assessment for **2026-12-28** — updated 2026-12-28T18:03:39Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
 | 🔴 | **Walton Wharf** | RED | 34 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
 | 🔴 | **Chertsey** | RED | 31 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 31 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Kingston HMT** | RED | 31 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Ditton's Bend** | RED | 31 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Teddington** | RED | 31 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Hogsmill confluence** | RED | 31 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Minima Yacht Club** | RED | 31 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
+| 🔴 | **Kingston Albany Reach** | RED | 27 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
+| 🔴 | **Kingston HMT** | RED | 27 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
+| 🔴 | **Ditton's Bend** | RED | 27 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
+| 🔴 | **Teddington** | RED | 27 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
+| 🔴 | **Hogsmill confluence** | RED | 27 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
+| 🔴 | **Minima Yacht Club** | RED | 27 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
