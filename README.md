@@ -14,11 +14,11 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-28** — updated 2026-12-28T06:04:24Z (model v3).
+Assessment for **2026-12-28** — updated 2026-12-28T12:03:19Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 36 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
+| 🔴 | **Walton Wharf** | RED | 35 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
 | 🔴 | **Chertsey** | RED | 31 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
 | 🔴 | **Kingston Albany Reach** | RED | 29 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
 | 🔴 | **Kingston HMT** | RED | 29 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
