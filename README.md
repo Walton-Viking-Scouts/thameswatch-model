@@ -14,26 +14,26 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-28** — updated 2026-12-28T21:02:33Z (model v3).
+Assessment for **2026-12-29** — updated 2026-12-29T00:05:40Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 34 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Chertsey** | RED | 34 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 34 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Kingston HMT** | RED | 34 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Ditton's Bend** | RED | 34 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Teddington** | RED | 34 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Hogsmill confluence** | RED | 34 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
-| 🔴 | **Minima Yacht Club** | RED | 34 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 1.4h · rain 4mm/48h |
+| 🟠 | **Walton Wharf** | AMBER | 36 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Chertsey** | AMBER | 34 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Kingston Albany Reach** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Kingston HMT** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Ditton's Bend** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Teddington** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Hogsmill confluence** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Minima Yacht Club** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
 
-**0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
+**0 🟢 GREEN · 8 🟠 AMBER · 0 🔴 RED**
 
 _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precautions_
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey flat · Mole flat · Thames flat._
+_Upstream watch (tributary flow, last 24h): Wey rising · Mole flat · Thames flat._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
