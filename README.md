@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-29** — updated 2026-12-29T09:03:30Z (model v3).
+Assessment for **2026-12-29** — updated 2026-12-29T12:04:40Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🟠 | **Walton Wharf** | AMBER | 37 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Chertsey** | AMBER | 34 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Kingston Albany Reach** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Kingston HMT** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Ditton's Bend** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Teddington** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Hogsmill confluence** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Minima Yacht Club** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Walton Wharf** | AMBER | 38 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Chertsey** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Kingston Albany Reach** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Kingston HMT** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Ditton's Bend** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Teddington** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Hogsmill confluence** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Minima Yacht Club** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
 
 **0 🟢 GREEN · 8 🟠 AMBER · 0 🔴 RED**
 
