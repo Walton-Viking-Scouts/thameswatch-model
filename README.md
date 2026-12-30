@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-30** — updated 2026-12-30T18:02:59Z (model v3).
+Assessment for **2026-12-30** — updated 2026-12-30T21:02:49Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
 | 🟠 | **Walton Wharf** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
 | 🟠 | **Chertsey** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Kingston Albany Reach** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Kingston HMT** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Ditton's Bend** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Teddington** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Hogsmill confluence** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Minima Yacht Club** | AMBER | 33 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Kingston Albany Reach** | AMBER | 34 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Kingston HMT** | AMBER | 34 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Ditton's Bend** | AMBER | 34 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Teddington** | AMBER | 34 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Hogsmill confluence** | AMBER | 34 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Minima Yacht Club** | AMBER | 34 m³/s | Autumn/winter — only 32% safe even when dry, test first |
 
 **0 🟢 GREEN · 8 🟠 AMBER · 0 🔴 RED**
 
