@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T03:03:24Z",
+  "generated_at": "2026-12-30T06:04:22Z",
   "assessment_date": "2026-12-30",
   "model_version": "v3",
   "sites": [
@@ -10,7 +10,7 @@
       "confidence": 67,
       "explanation": "Autumn/winter \u2014 only 32% safe even when dry, test first",
       "why_detail": "",
-      "live_flow_m3s": 33.498,
+      "live_flow_m3s": 33.497,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 0.0,
@@ -30,8 +30,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.482,
-          "mole_flow_15min": 3.853
+          "wey_flow_15min": 6.843,
+          "mole_flow_15min": 3.821
         }
       },
       "data_quality": {
@@ -49,7 +49,7 @@
       "confidence": 67,
       "explanation": "Autumn/winter \u2014 only 32% safe even when dry, test first",
       "why_detail": "",
-      "live_flow_m3s": 31.646,
+      "live_flow_m3s": 31.918,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 0.0,
@@ -69,8 +69,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.482,
-          "mole_flow_15min": 3.853
+          "wey_flow_15min": 6.843,
+          "mole_flow_15min": 3.821
         }
       },
       "data_quality": {
@@ -88,7 +88,7 @@
       "confidence": 67,
       "explanation": "Autumn/winter \u2014 only 32% safe even when dry, test first",
       "why_detail": "",
-      "live_flow_m3s": 30.611,
+      "live_flow_m3s": 31.238,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.0,
@@ -108,8 +108,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.482,
-          "mole_flow_15min": 3.853
+          "wey_flow_15min": 6.843,
+          "mole_flow_15min": 3.821
         }
       },
       "data_quality": {
@@ -127,7 +127,7 @@
       "confidence": 67,
       "explanation": "Autumn/winter \u2014 only 32% safe even when dry, test first",
       "why_detail": "",
-      "live_flow_m3s": 30.611,
+      "live_flow_m3s": 31.238,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.0,
@@ -147,8 +147,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.482,
-          "mole_flow_15min": 3.853
+          "wey_flow_15min": 6.843,
+          "mole_flow_15min": 3.821
         }
       },
       "data_quality": {
@@ -166,7 +166,7 @@
       "confidence": 67,
       "explanation": "Autumn/winter \u2014 only 32% safe even when dry, test first",
       "why_detail": "",
-      "live_flow_m3s": 30.611,
+      "live_flow_m3s": 31.238,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.0,
@@ -186,8 +186,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.482,
-          "mole_flow_15min": 3.853
+          "wey_flow_15min": 6.843,
+          "mole_flow_15min": 3.821
         }
       },
       "data_quality": {
@@ -205,7 +205,7 @@
       "confidence": 67,
       "explanation": "Autumn/winter \u2014 only 32% safe even when dry, test first",
       "why_detail": "",
-      "live_flow_m3s": 30.611,
+      "live_flow_m3s": 31.238,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.0,
@@ -225,8 +225,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.482,
-          "mole_flow_15min": 3.853
+          "wey_flow_15min": 6.843,
+          "mole_flow_15min": 3.821
         }
       },
       "data_quality": {
@@ -244,7 +244,7 @@
       "confidence": 67,
       "explanation": "Autumn/winter \u2014 only 32% safe even when dry, test first",
       "why_detail": "",
-      "live_flow_m3s": 30.611,
+      "live_flow_m3s": 31.238,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.0,
@@ -264,8 +264,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.482,
-          "mole_flow_15min": 3.853
+          "wey_flow_15min": 6.843,
+          "mole_flow_15min": 3.821
         }
       },
       "data_quality": {
@@ -283,7 +283,7 @@
       "confidence": 67,
       "explanation": "Autumn/winter \u2014 only 32% safe even when dry, test first",
       "why_detail": "",
-      "live_flow_m3s": 30.611,
+      "live_flow_m3s": 31.238,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 0.0,
@@ -303,8 +303,8 @@
           "wey_rising": false,
           "mole_rising": false,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.482,
-          "mole_flow_15min": 3.853
+          "wey_flow_15min": 6.843,
+          "mole_flow_15min": 3.821
         }
       },
       "data_quality": {
@@ -325,7 +325,7 @@
         "catchment": "Wey",
         "joins": "the Thames at Weybridge, above Walton",
         "rain_gauge": "Cranleigh rain (Wey catchment)",
-        "rain_5d_mm": 5.8,
+        "rain_5d_mm": 8.5,
         "rain_recent": [
           {
             "date": "2026-12-26",
@@ -345,12 +345,12 @@
           },
           {
             "date": "2026-12-30",
-            "mm": 0.74
+            "mm": 3.43
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 7.482,
-        "flow_change_pct": -13,
+        "flow_m3s": 6.844,
+        "flow_change_pct": -19,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "easing"
@@ -359,7 +359,7 @@
         "catchment": "Mole",
         "joins": "the Thames at East Molesey, above Kingston",
         "rain_gauge": "Burstow rain (Mole catchment)",
-        "rain_5d_mm": 3.6,
+        "rain_5d_mm": 5.7,
         "rain_recent": [
           {
             "date": "2026-12-26",
@@ -379,12 +379,12 @@
           },
           {
             "date": "2026-12-30",
-            "mm": 0.58
+            "mm": 2.73
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 3.853,
-        "flow_change_pct": -14,
+        "flow_m3s": 3.821,
+        "flow_change_pct": -11,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "easing"
@@ -417,8 +417,8 @@
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 24.945,
-        "flow_change_pct": 0,
+        "flow_m3s": 25.047,
+        "flow_change_pct": 1,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
