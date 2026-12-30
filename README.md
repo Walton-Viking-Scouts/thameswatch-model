@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-29** — updated 2026-12-29T21:03:14Z (model v3).
+Assessment for **2026-12-30** — updated 2026-12-30T00:06:21Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🟠 | **Walton Wharf** | AMBER | 35 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Chertsey** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Kingston Albany Reach** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Kingston HMT** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Ditton's Bend** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Teddington** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Hogsmill confluence** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
-| 🟠 | **Minima Yacht Club** | AMBER | 32 m³/s | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Walton Wharf** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Chertsey** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Kingston Albany Reach** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Kingston HMT** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Ditton's Bend** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Teddington** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Hogsmill confluence** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
+| 🟠 | **Minima Yacht Club** | AMBER | — | Autumn/winter — only 32% safe even when dry, test first |
 
 **0 🟢 GREEN · 8 🟠 AMBER · 0 🔴 RED**
 
@@ -33,7 +33,7 @@ _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precauti
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey easing · Mole easing · Thames flat._
+_Upstream watch (tributary flow, last 24h): Wey flat · Mole easing · Thames flat._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
