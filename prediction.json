@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:03:04Z",
+  "generated_at": "2026-12-31T18:03:46Z",
   "assessment_date": "2026-12-31",
   "model_version": "v3",
   "sites": [
@@ -10,7 +10,7 @@
       "confidence": 65,
       "explanation": "Rained today (3mm/48h) \u2014 only 35% safe even without CSO",
       "why_detail": "rain 3mm/48h",
-      "live_flow_m3s": 35.33,
+      "live_flow_m3s": 34.088,
       "flow_gauge": "walton",
       "inputs": {
         "rain_48h": 3.05,
@@ -30,8 +30,7 @@
           "wey_rising": false,
           "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.697,
-          "mole_flow_15min": 4.748
+          "mole_flow_15min": 4.984
         }
       },
       "data_quality": {
@@ -39,6 +38,7 @@
         "flow_data_date": "2026-12-29",
         "data_lag_days": 2,
         "warnings": [
+          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -49,7 +49,7 @@
       "confidence": 65,
       "explanation": "Rained today (3mm/48h) \u2014 only 35% safe even without CSO",
       "why_detail": "rain 3mm/48h",
-      "live_flow_m3s": 31.317,
+      "live_flow_m3s": 31.557,
       "flow_gauge": "staines",
       "inputs": {
         "rain_48h": 3.05,
@@ -69,8 +69,7 @@
           "wey_rising": false,
           "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.697,
-          "mole_flow_15min": 4.748
+          "mole_flow_15min": 4.984
         }
       },
       "data_quality": {
@@ -78,6 +77,7 @@
         "flow_data_date": "2026-12-29",
         "data_lag_days": 2,
         "warnings": [
+          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -87,8 +87,8 @@
       "level": "RED",
       "confidence": 65,
       "explanation": "Rained today (3mm/48h) \u2014 only 35% safe even without CSO",
-      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (4.7 m\u00b3/s)",
-      "live_flow_m3s": 39.181,
+      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (5.0 m\u00b3/s)",
+      "live_flow_m3s": 36.819,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.05,
@@ -108,8 +108,7 @@
           "wey_rising": false,
           "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.697,
-          "mole_flow_15min": 4.748
+          "mole_flow_15min": 4.984
         }
       },
       "data_quality": {
@@ -117,6 +116,7 @@
         "flow_data_date": "2026-12-29",
         "data_lag_days": 2,
         "warnings": [
+          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -126,8 +126,8 @@
       "level": "RED",
       "confidence": 65,
       "explanation": "Rained today (3mm/48h) \u2014 only 35% safe even without CSO",
-      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (4.7 m\u00b3/s)",
-      "live_flow_m3s": 39.181,
+      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (5.0 m\u00b3/s)",
+      "live_flow_m3s": 36.819,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.05,
@@ -147,8 +147,7 @@
           "wey_rising": false,
           "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.697,
-          "mole_flow_15min": 4.748
+          "mole_flow_15min": 4.984
         }
       },
       "data_quality": {
@@ -156,6 +155,7 @@
         "flow_data_date": "2026-12-29",
         "data_lag_days": 2,
         "warnings": [
+          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -165,8 +165,8 @@
       "level": "RED",
       "confidence": 65,
       "explanation": "Rained today (3mm/48h) \u2014 only 35% safe even without CSO",
-      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (4.7 m\u00b3/s)",
-      "live_flow_m3s": 39.181,
+      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (5.0 m\u00b3/s)",
+      "live_flow_m3s": 36.819,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.05,
@@ -186,8 +186,7 @@
           "wey_rising": false,
           "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.697,
-          "mole_flow_15min": 4.748
+          "mole_flow_15min": 4.984
         }
       },
       "data_quality": {
@@ -195,6 +194,7 @@
         "flow_data_date": "2026-12-29",
         "data_lag_days": 2,
         "warnings": [
+          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -204,8 +204,8 @@
       "level": "RED",
       "confidence": 65,
       "explanation": "Rained today (3mm/48h) \u2014 only 35% safe even without CSO",
-      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (4.7 m\u00b3/s)",
-      "live_flow_m3s": 39.181,
+      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (5.0 m\u00b3/s)",
+      "live_flow_m3s": 36.819,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.05,
@@ -225,8 +225,7 @@
           "wey_rising": false,
           "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.697,
-          "mole_flow_15min": 4.748
+          "mole_flow_15min": 4.984
         }
       },
       "data_quality": {
@@ -234,6 +233,7 @@
         "flow_data_date": "2026-12-29",
         "data_lag_days": 2,
         "warnings": [
+          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -243,8 +243,8 @@
       "level": "RED",
       "confidence": 65,
       "explanation": "Rained today (3mm/48h) \u2014 only 35% safe even without CSO",
-      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (4.7 m\u00b3/s)",
-      "live_flow_m3s": 39.181,
+      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (5.0 m\u00b3/s)",
+      "live_flow_m3s": 36.819,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.05,
@@ -264,8 +264,7 @@
           "wey_rising": false,
           "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.697,
-          "mole_flow_15min": 4.748
+          "mole_flow_15min": 4.984
         }
       },
       "data_quality": {
@@ -273,6 +272,7 @@
         "flow_data_date": "2026-12-29",
         "data_lag_days": 2,
         "warnings": [
+          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -282,8 +282,8 @@
       "level": "RED",
       "confidence": 65,
       "explanation": "Rained today (3mm/48h) \u2014 only 35% safe even without CSO",
-      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (4.7 m\u00b3/s)",
-      "live_flow_m3s": 39.181,
+      "why_detail": "rain 3mm/48h \u00b7 Mole flow rising (5.0 m\u00b3/s)",
+      "live_flow_m3s": 36.819,
       "flow_gauge": "kingston",
       "inputs": {
         "rain_48h": 3.05,
@@ -303,8 +303,7 @@
           "wey_rising": false,
           "mole_rising": true,
           "surge_source": "15min-live",
-          "wey_flow_15min": 7.697,
-          "mole_flow_15min": 4.748
+          "mole_flow_15min": 4.984
         }
       },
       "data_quality": {
@@ -312,6 +311,7 @@
         "flow_data_date": "2026-12-29",
         "data_lag_days": 2,
         "warnings": [
+          "15-min wey surge check failed: HTTPSConnectionPool(host='environment.data.gov.uk', port=443): Read timed out. (read timeout=30)",
           "flow data 2 day(s) behind assessment date"
         ]
       }
@@ -349,8 +349,8 @@
           }
         ],
         "flow_station": "Wey at Weybridge",
-        "flow_m3s": 7.697,
-        "flow_change_pct": 5,
+        "flow_m3s": 7.906,
+        "flow_change_pct": 4,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "flat"
@@ -383,8 +383,8 @@
           }
         ],
         "flow_station": "Mole at Esher",
-        "flow_m3s": 4.748,
-        "flow_change_pct": 33,
+        "flow_m3s": 5.008,
+        "flow_change_pct": 38,
         "flow_window": "24h",
         "flow_source": "15min",
         "status": "surge"
@@ -393,7 +393,7 @@
         "catchment": "Thames",
         "joins": "the stretch from upstream (Reading and beyond)",
         "rain_gauge": "Reading University rain (Thames upstream)",
-        "rain_5d_mm": 0.6,
+        "rain_5d_mm": 0.8,
         "rain_recent": [
           {
             "date": "2026-12-27",
@@ -413,14 +413,14 @@
           },
           {
             "date": "2026-12-31",
-            "mm": 0.0
+            "mm": 0.18
           }
         ],
         "flow_station": "Thames at Reading",
-        "flow_m3s": 26.214,
-        "flow_change_pct": 5,
+        "flow_m3s": 24.824,
+        "flow_change_pct": -2,
         "flow_window": "24h",
-        "flow_source": "15min",
+        "flow_source": "daily",
         "status": "flat"
       }
     ]
