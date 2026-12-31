@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-31** — updated 2026-12-31T06:03:47Z (model v3).
+Assessment for **2026-12-31** — updated 2026-12-31T09:03:23Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 33 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
+| 🔴 | **Walton Wharf** | RED | — | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
 | 🔴 | **Chertsey** | RED | 32 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 35 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
-| 🔴 | **Kingston HMT** | RED | 35 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
-| 🔴 | **Ditton's Bend** | RED | 35 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
-| 🔴 | **Teddington** | RED | 35 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
-| 🔴 | **Hogsmill confluence** | RED | 35 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
-| 🔴 | **Minima Yacht Club** | RED | 35 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
+| 🔴 | **Kingston Albany Reach** | RED | 34 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
+| 🔴 | **Kingston HMT** | RED | 34 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
+| 🔴 | **Ditton's Bend** | RED | 34 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
+| 🔴 | **Teddington** | RED | 34 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
+| 🔴 | **Hogsmill confluence** | RED | 34 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
+| 🔴 | **Minima Yacht Club** | RED | 34 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
