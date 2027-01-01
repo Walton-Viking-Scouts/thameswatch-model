@@ -14,26 +14,26 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2026-12-31** — updated 2026-12-31T21:02:38Z (model v3).
+Assessment for **2027-01-01** — updated 2027-01-01T00:06:52Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 36 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
-| 🔴 | **Chertsey** | RED | 31 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 31 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h · Mole flow rising (5.4 m³/s) |
-| 🔴 | **Kingston HMT** | RED | 31 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h · Mole flow rising (5.4 m³/s) |
-| 🔴 | **Ditton's Bend** | RED | 31 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h · Mole flow rising (5.4 m³/s) |
-| 🔴 | **Teddington** | RED | 31 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h · Mole flow rising (5.4 m³/s) |
-| 🔴 | **Hogsmill confluence** | RED | 31 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h · Mole flow rising (5.4 m³/s) |
-| 🔴 | **Minima Yacht Club** | RED | 31 m³/s | Rained today (3mm/48h) — only 35% safe even without CSO<br>rain 3mm/48h · Mole flow rising (5.4 m³/s) |
+| 🟠 | **Walton Wharf** | AMBER | 34 m³/s | Moderate rain (4mm/48h) — 55% safe, test first<br>rain 4mm/48h |
+| 🟠 | **Chertsey** | AMBER | 32 m³/s | Moderate rain (4mm/48h) — 55% safe, test first<br>rain 4mm/48h |
+| 🟠 | **Kingston Albany Reach** | AMBER | 34 m³/s | Moderate rain (4mm/48h) — 55% safe, test first<br>rain 4mm/48h · Mole flow rising (5.4 m³/s) |
+| 🟠 | **Kingston HMT** | AMBER | 34 m³/s | Moderate rain (4mm/48h) — 55% safe, test first<br>rain 4mm/48h · Mole flow rising (5.4 m³/s) |
+| 🟠 | **Ditton's Bend** | AMBER | 34 m³/s | Moderate rain (4mm/48h) — 55% safe, test first<br>rain 4mm/48h · Mole flow rising (5.4 m³/s) |
+| 🟠 | **Teddington** | AMBER | 34 m³/s | Moderate rain (4mm/48h) — 55% safe, test first<br>rain 4mm/48h · Mole flow rising (5.4 m³/s) |
+| 🟠 | **Hogsmill confluence** | AMBER | 34 m³/s | Moderate rain (4mm/48h) — 55% safe, test first<br>rain 4mm/48h · Mole flow rising (5.4 m³/s) |
+| 🟠 | **Minima Yacht Club** | AMBER | 34 m³/s | Moderate rain (4mm/48h) — 55% safe, test first<br>rain 4mm/48h · Mole flow rising (5.4 m³/s) |
 
-**0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
+**0 🟢 GREEN · 8 🟠 AMBER · 0 🔴 RED**
 
 _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precautions_
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey rising · Mole surge · Thames rising._
+_Upstream watch (tributary flow, last 24h): Wey flat · Mole surge · Thames flat._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
