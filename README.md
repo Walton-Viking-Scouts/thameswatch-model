@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2027-01-01** — updated 2027-01-01T21:03:17Z (model v3).
+Assessment for **2027-01-02** — updated 2027-01-02T00:05:33Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 85 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge 1.0h, Ripley (live) · ThamesUpstream: Windsor 2.0h · rain 4mm/48h · Wey flow rising (19.0 m³/s) |
-| 🔴 | **Chertsey** | RED | 66 m³/s | Moderate rain (4mm) + CSO active — only 16% safe<br>ThamesUpstream: Windsor 2.0h · rain 4mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 84 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge 1.0h, Ripley (live) · Mole: Cobham Bridge, Adj Cobham PS 1.0h, Stoke Road, Cobham 1.6h, Leatherhead 2.0h, River Lane 1.8h, Esher (live) · ThamesUpstream: Windsor 2.0h · rain 4mm/48h · Wey flow rising (19.0 m³/s) · Mole flow rising (7.6 m³/s) |
-| 🔴 | **Kingston HMT** | RED | 84 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge 1.0h, Ripley (live) · Mole: Cobham Bridge, Adj Cobham PS 1.0h, Stoke Road, Cobham 1.6h, Leatherhead 2.0h, River Lane 1.8h, Esher (live) · ThamesUpstream: Windsor 2.0h · rain 4mm/48h · Wey flow rising (19.0 m³/s) · Mole flow rising (7.6 m³/s) |
-| 🔴 | **Ditton's Bend** | RED | 84 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge 1.0h, Ripley (live) · Mole: Cobham Bridge, Adj Cobham PS 1.0h, Stoke Road, Cobham 1.6h, Leatherhead 2.0h, River Lane 1.8h, Esher (live) · ThamesUpstream: Windsor 2.0h · rain 4mm/48h · Wey flow rising (19.0 m³/s) · Mole flow rising (7.6 m³/s) |
-| 🔴 | **Teddington** | RED | 84 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge 1.0h, Ripley (live) · Mole: Cobham Bridge, Adj Cobham PS 1.0h, Stoke Road, Cobham 1.6h, Leatherhead 2.0h, River Lane 1.8h, Esher (live) · ThamesUpstream: Windsor 2.0h · rain 4mm/48h · Wey flow rising (19.0 m³/s) · Mole flow rising (7.6 m³/s) |
-| 🔴 | **Hogsmill confluence** | RED | 84 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge 1.0h, Ripley (live) · Mole: Cobham Bridge, Adj Cobham PS 1.0h, Stoke Road, Cobham 1.6h, Leatherhead 2.0h, River Lane 1.8h, Esher (live) · ThamesUpstream: Windsor 2.0h · rain 4mm/48h · Wey flow rising (19.0 m³/s) · Mole flow rising (7.6 m³/s) |
-| 🔴 | **Minima Yacht Club** | RED | 84 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Weybridge 1.0h, Ripley (live) · Mole: Cobham Bridge, Adj Cobham PS 1.0h, Stoke Road, Cobham 1.6h, Leatherhead 2.0h, River Lane 1.8h, Esher (live) · ThamesUpstream: Windsor 2.0h · rain 4mm/48h · Wey flow rising (19.0 m³/s) · Mole flow rising (7.6 m³/s) |
+| 🔴 | **Walton Wharf** | RED | 84 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · ThamesUpstream: Windsor 26.0h · rain 18mm/48h |
+| 🔴 | **Chertsey** | RED | 67 m³/s | Heavy rain (18mm/48h) — only 5-20% safe<br>ThamesUpstream: Windsor 26.0h · rain 18mm/48h |
+| 🔴 | **Kingston Albany Reach** | RED | — | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 26.0h · rain 18mm/48h · Mole flow rising (10.4 m³/s) |
+| 🔴 | **Kingston HMT** | RED | — | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 26.0h · rain 18mm/48h · Mole flow rising (10.4 m³/s) |
+| 🔴 | **Ditton's Bend** | RED | — | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 26.0h · rain 18mm/48h · Mole flow rising (10.4 m³/s) |
+| 🔴 | **Teddington** | RED | — | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 26.0h · rain 18mm/48h · Mole flow rising (10.4 m³/s) |
+| 🔴 | **Hogsmill confluence** | RED | — | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 26.0h · rain 18mm/48h · Mole flow rising (10.4 m³/s) |
+| 🔴 | **Minima Yacht Club** | RED | — | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 26.0h · rain 18mm/48h · Mole flow rising (10.4 m³/s) |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
@@ -33,7 +33,7 @@ _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precauti
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey surge · Mole surge · Thames surge._
+_Upstream watch (tributary flow, last 24h): Wey rising · Mole surge · Thames surge._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
