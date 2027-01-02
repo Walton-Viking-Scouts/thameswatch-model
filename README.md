@@ -14,18 +14,18 @@ It checks rainfall, river flow, and sewage-discharge conditions and returns a
 <!-- PREDICTION:START -->
 ## Current water-safety status
 
-Assessment for **2027-01-02** — updated 2027-01-02T09:02:54Z (model v3).
+Assessment for **2027-01-02** — updated 2027-01-02T12:05:03Z (model v3).
 
 | | Site | Status | Flow (live) | Why this colour |
 |---|---|---|---|---|
-| 🔴 | **Walton Wharf** | RED | 77 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h |
-| 🔴 | **Chertsey** | RED | 59 m³/s | Heavy rain (18mm/48h) — only 5-20% safe<br>ThamesUpstream: Windsor 15.9h · rain 18mm/48h |
-| 🔴 | **Kingston Albany Reach** | RED | 87 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (16.9 m³/s) |
-| 🔴 | **Kingston HMT** | RED | 87 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (16.9 m³/s) |
-| 🔴 | **Ditton's Bend** | RED | 87 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (16.9 m³/s) |
-| 🔴 | **Teddington** | RED | 87 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (16.9 m³/s) |
-| 🔴 | **Hogsmill confluence** | RED | 87 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (16.9 m³/s) |
-| 🔴 | **Minima Yacht Club** | RED | 87 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (16.9 m³/s) |
+| 🔴 | **Walton Wharf** | RED | 76 m³/s | Multiple river CSOs active (ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h |
+| 🔴 | **Chertsey** | RED | 67 m³/s | Heavy rain (18mm/48h) — only 5-20% safe<br>ThamesUpstream: Windsor 15.9h · rain 18mm/48h |
+| 🔴 | **Kingston Albany Reach** | RED | 89 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (18.9 m³/s) |
+| 🔴 | **Kingston HMT** | RED | 89 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (18.9 m³/s) |
+| 🔴 | **Ditton's Bend** | RED | 89 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (18.9 m³/s) |
+| 🔴 | **Teddington** | RED | 89 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (18.9 m³/s) |
+| 🔴 | **Hogsmill confluence** | RED | 89 m³/s | Multiple river CSOs active (Hogsmill, Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (18.9 m³/s) |
+| 🔴 | **Minima Yacht Club** | RED | 89 m³/s | Multiple river CSOs active (Mole, ThamesUpstream, Wey) — 0% safe historically<br>Wey: Woking 1.8h, Ripley 24.0h, Weybridge 9.8h · Mole: Cobham Bridge, Adj Cobham PS 11.0h, Stoke Road, Cobham 5.4h, Esher 9.2h, Leatherhead 26.0h, River Lane 3.2h · ThamesUpstream: Windsor 15.9h · rain 18mm/48h · Mole flow rising (18.9 m³/s) |
 
 **0 🟢 GREEN · 0 🟠 AMBER · 8 🔴 RED**
 
@@ -33,7 +33,7 @@ _🔴 enhanced precautions · 🟠 increased precautions · 🟢 normal precauti
 
 _safe = EC ≤ 500 · unsafe = EC > 500 · dangerous = EC > 2000 (cfu/100ml)_
 
-_Upstream watch (tributary flow, last 24h): Wey surge · Mole surge · Thames surge._
+_Upstream watch (tributary flow, last 24h): Wey surge · Mole surge · Thames rising._
 
 _Full reasoning and data quality in [`prediction.json`](prediction.json); methodology in [`EXEC-SUMMARY.md`](EXEC-SUMMARY.md)._
 <!-- PREDICTION:END -->
